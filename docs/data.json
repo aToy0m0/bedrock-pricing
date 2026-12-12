@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-10T09:09:21.769Z",
+ "generatedAt": "2026-12-12T10:51:39.564Z",
  "source": "AWS Price List Bulk API (AmazonBedrock + AmazonBedrockFoundationModels)",
- "publicationDate": "2026-12-04T18:40:17Z",
+ "publicationDate": "2026-12-11T20:40:13Z",
  "rows": [
   {
    "p": "AI21 Labs",
@@ -24028,6 +24028,15 @@
    "p": "その他",
    "m": "Amazon Ergo 1.0",
    "r": [
+    "sa-west-1"
+   ],
+   "i": 1.1,
+   "o": 3.3
+  },
+  {
+   "p": "その他",
+   "m": "Amazon Ergo 1.0",
+   "r": [
     "us-east-1"
    ],
    "i": 1.1,
@@ -24325,6 +24334,15 @@
    "p": "その他",
    "m": "Amazon Ergo 1.0 (クロスリージョン)",
    "r": [
+    "sa-west-1"
+   ],
+   "i": 1,
+   "o": 3
+  },
+  {
+   "p": "その他",
+   "m": "Amazon Ergo 1.0 (クロスリージョン)",
+   "r": [
     "us-east-1"
    ],
    "i": 1,
@@ -24614,6 +24632,15 @@
    "m": "Amazon Ergo 1.0 (バッチ)",
    "r": [
     "sa-east-1"
+   ],
+   "i": 1.1,
+   "o": 3.3
+  },
+  {
+   "p": "その他",
+   "m": "Amazon Ergo 1.0 (バッチ)",
+   "r": [
+    "sa-west-1"
    ],
    "i": 1.1,
    "o": 3.3
@@ -25603,6 +25630,15 @@
    "p": "その他",
    "m": "Grok 4.7",
    "r": [
+    "sa-west-1"
+   ],
+   "i": 2.2,
+   "o": 6.6
+  },
+  {
+   "p": "その他",
+   "m": "Grok 4.7",
+   "r": [
     "us-east-1"
    ],
    "i": 2.2,
@@ -25900,6 +25936,15 @@
    "p": "その他",
    "m": "Grok 4.7 (クロスリージョン)",
    "r": [
+    "sa-west-1"
+   ],
+   "i": 2,
+   "o": 6
+  },
+  {
+   "p": "その他",
+   "m": "Grok 4.7 (クロスリージョン)",
+   "r": [
     "us-east-1"
    ],
    "i": 2,
@@ -26189,6 +26234,15 @@
    "m": "Grok 4.7 (バッチ)",
    "r": [
     "sa-east-1"
+   ],
+   "i": 1.1,
+   "o": 3.3
+  },
+  {
+   "p": "その他",
+   "m": "Grok 4.7 (バッチ)",
+   "r": [
+    "sa-west-1"
    ],
    "i": 1.1,
    "o": 3.3
@@ -27295,6 +27349,15 @@
    "p": "その他",
    "m": "OpenAI Daybreak Blue: GPT-6 Luna",
    "r": [
+    "sa-west-1"
+   ],
+   "i": 0.22,
+   "o": null
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI Daybreak Blue: GPT-6 Luna",
+   "r": [
     "us-east-1"
    ],
    "i": 0.22,
@@ -27574,6 +27637,15 @@
    "p": "その他",
    "m": "OpenAI Daybreak Blue: GPT-6 Luna (クロスリージョン)",
    "r": [
+    "sa-west-1"
+   ],
+   "i": 0.2,
+   "o": null
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI Daybreak Blue: GPT-6 Luna (クロスリージョン)",
+   "r": [
     "us-east-1"
    ],
    "i": 0.2,
@@ -27622,6 +27694,15 @@
     "ca-west-1"
    ],
    "i": 4.4,
+   "o": 11
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI Daybreak Blue: GPT-6 Sol",
+   "r": [
+    "sa-west-1"
+   ],
+   "i": null,
    "o": 11
   },
   {
@@ -27901,6 +27982,15 @@
     "sa-east-1"
    ],
    "i": 4,
+   "o": 15
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI Daybreak Blue: GPT-6 Sol (クロスリージョン)",
+   "r": [
+    "sa-west-1"
+   ],
+   "i": 2,
    "o": 15
   },
   {
@@ -28303,6 +28393,15 @@
    "p": "その他",
    "m": "OpenAI Daybreak Red: GPT-6 Cyber",
    "r": [
+    "sa-west-1"
+   ],
+   "i": 44,
+   "o": 110
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI Daybreak Red: GPT-6 Cyber",
+   "r": [
     "us-east-1"
    ],
    "i": 22,
@@ -28577,6 +28676,15 @@
    ],
    "i": 20,
    "o": 100
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI Daybreak Red: GPT-6 Cyber (クロスリージョン)",
+   "r": [
+    "sa-west-1"
+   ],
+   "i": 40,
+   "o": 150
   },
   {
    "p": "その他",
@@ -32006,6 +32114,339 @@
    ],
    "i": 2,
    "o": 15
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI GPT-6.3 Astra",
+   "r": [
+    "ca-central-1"
+   ],
+   "i": 8.8,
+   "o": 66
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI GPT-6.3 Astra",
+   "r": [
+    "ca-west-1"
+   ],
+   "i": 17.6,
+   "o": 66
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI GPT-6.3 Astra",
+   "r": [
+    "us-east-1"
+   ],
+   "i": 8.8,
+   "o": 44
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI GPT-6.3 Astra",
+   "r": [
+    "us-east-2"
+   ],
+   "i": 17.6,
+   "o": 44
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI GPT-6.3 Astra",
+   "r": [
+    "us-west-1"
+   ],
+   "i": 8.8,
+   "o": 44
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI GPT-6.3 Astra",
+   "r": [
+    "us-west-2"
+   ],
+   "i": 17.6,
+   "o": 66
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI GPT-6.3 Astra (クロスリージョン)",
+   "r": [
+    "af-south-1"
+   ],
+   "i": 16,
+   "o": 40
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI GPT-6.3 Astra (クロスリージョン)",
+   "r": [
+    "ap-east-2"
+   ],
+   "i": 8,
+   "o": 60
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI GPT-6.3 Astra (クロスリージョン)",
+   "r": [
+    "ap-northeast-1"
+   ],
+   "i": 16,
+   "o": 60
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI GPT-6.3 Astra (クロスリージョン)",
+   "r": [
+    "ap-northeast-2"
+   ],
+   "i": 8,
+   "o": 40
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI GPT-6.3 Astra (クロスリージョン)",
+   "r": [
+    "ap-northeast-3"
+   ],
+   "i": 8,
+   "o": 40
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI GPT-6.3 Astra (クロスリージョン)",
+   "r": [
+    "ap-south-1"
+   ],
+   "i": 8,
+   "o": 40
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI GPT-6.3 Astra (クロスリージョン)",
+   "r": [
+    "ap-south-2"
+   ],
+   "i": 16,
+   "o": 60
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI GPT-6.3 Astra (クロスリージョン)",
+   "r": [
+    "ap-southeast-1"
+   ],
+   "i": 16,
+   "o": 40
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI GPT-6.3 Astra (クロスリージョン)",
+   "r": [
+    "ap-southeast-2"
+   ],
+   "i": 8,
+   "o": 60
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI GPT-6.3 Astra (クロスリージョン)",
+   "r": [
+    "ap-southeast-3"
+   ],
+   "i": 8,
+   "o": 40
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI GPT-6.3 Astra (クロスリージョン)",
+   "r": [
+    "ap-southeast-4"
+   ],
+   "i": 8,
+   "o": 60
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI GPT-6.3 Astra (クロスリージョン)",
+   "r": [
+    "ap-southeast-5"
+   ],
+   "i": 16,
+   "o": 60
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI GPT-6.3 Astra (クロスリージョン)",
+   "r": [
+    "ap-southeast-6"
+   ],
+   "i": 8,
+   "o": 60
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI GPT-6.3 Astra (クロスリージョン)",
+   "r": [
+    "ap-southeast-7"
+   ],
+   "i": 16,
+   "o": 60
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI GPT-6.3 Astra (クロスリージョン)",
+   "r": [
+    "ca-central-1"
+   ],
+   "i": 8,
+   "o": 40
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI GPT-6.3 Astra (クロスリージョン)",
+   "r": [
+    "ca-west-1"
+   ],
+   "i": 8,
+   "o": 60
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI GPT-6.3 Astra (クロスリージョン)",
+   "r": [
+    "eu-central-1"
+   ],
+   "i": 16,
+   "o": 40
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI GPT-6.3 Astra (クロスリージョン)",
+   "r": [
+    "eu-central-2"
+   ],
+   "i": 8,
+   "o": 60
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI GPT-6.3 Astra (クロスリージョン)",
+   "r": [
+    "eu-north-1"
+   ],
+   "i": 16,
+   "o": 40
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI GPT-6.3 Astra (クロスリージョン)",
+   "r": [
+    "eu-south-1"
+   ],
+   "i": 16,
+   "o": 40
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI GPT-6.3 Astra (クロスリージョン)",
+   "r": [
+    "eu-south-2"
+   ],
+   "i": 16,
+   "o": 60
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI GPT-6.3 Astra (クロスリージョン)",
+   "r": [
+    "eu-west-1"
+   ],
+   "i": 8,
+   "o": 40
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI GPT-6.3 Astra (クロスリージョン)",
+   "r": [
+    "eu-west-2"
+   ],
+   "i": 8,
+   "o": 40
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI GPT-6.3 Astra (クロスリージョン)",
+   "r": [
+    "eu-west-3"
+   ],
+   "i": 16,
+   "o": 60
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI GPT-6.3 Astra (クロスリージョン)",
+   "r": [
+    "il-central-1"
+   ],
+   "i": 8,
+   "o": 60
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI GPT-6.3 Astra (クロスリージョン)",
+   "r": [
+    "mx-central-1"
+   ],
+   "i": 16,
+   "o": 40
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI GPT-6.3 Astra (クロスリージョン)",
+   "r": [
+    "sa-east-1"
+   ],
+   "i": 8,
+   "o": 60
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI GPT-6.3 Astra (クロスリージョン)",
+   "r": [
+    "us-east-1"
+   ],
+   "i": 8,
+   "o": 40
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI GPT-6.3 Astra (クロスリージョン)",
+   "r": [
+    "us-east-2"
+   ],
+   "i": 16,
+   "o": 40
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI GPT-6.3 Astra (クロスリージョン)",
+   "r": [
+    "us-west-1"
+   ],
+   "i": 16,
+   "o": 40
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI GPT-6.3 Astra (クロスリージョン)",
+   "r": [
+    "us-west-2"
+   ],
+   "i": 8,
+   "o": 40
   },
   {
    "p": "その他",
