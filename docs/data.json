@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T09:17:52.333Z",
+ "generatedAt": "2026-12-16T09:23:49.156Z",
  "source": "AWS Price List Bulk API (AmazonBedrock + AmazonBedrockFoundationModels)",
  "publicationDate": "2026-12-11T20:40:13Z",
  "rows": [
@@ -6221,6 +6221,24 @@
    ],
    "i": 0.11,
    "o": 2.75
+  },
+  {
+   "p": "Anthropic",
+   "m": "Claude Haiku 5.5",
+   "r": [
+    "ap-south-1"
+   ],
+   "i": 0.55,
+   "o": 2.75
+  },
+  {
+   "p": "Anthropic",
+   "m": "Claude Haiku 5.5",
+   "r": [
+    "ap-south-2"
+   ],
+   "i": 0.55,
+   "o": 0.55
   },
   {
    "p": "Anthropic",
@@ -12778,6 +12796,24 @@
    "p": "Anthropic",
    "m": "Claude Sonnet 5.5",
    "r": [
+    "ap-northeast-1"
+   ],
+   "i": 2.2,
+   "o": 11
+  },
+  {
+   "p": "Anthropic",
+   "m": "Claude Sonnet 5.5",
+   "r": [
+    "ap-northeast-3"
+   ],
+   "i": 2.2,
+   "o": 11
+  },
+  {
+   "p": "Anthropic",
+   "m": "Claude Sonnet 5.5",
+   "r": [
     "ap-southeast-2"
    ],
    "i": 2.2,
@@ -12940,7 +12976,25 @@
    "p": "Anthropic",
    "m": "Claude Sonnet 5.5 (クロスリージョン)",
    "r": [
+    "ap-northeast-1"
+   ],
+   "i": 2,
+   "o": 10
+  },
+  {
+   "p": "Anthropic",
+   "m": "Claude Sonnet 5.5 (クロスリージョン)",
+   "r": [
     "ap-northeast-2"
+   ],
+   "i": 2,
+   "o": 10
+  },
+  {
+   "p": "Anthropic",
+   "m": "Claude Sonnet 5.5 (クロスリージョン)",
+   "r": [
+    "ap-northeast-3"
    ],
    "i": 2,
    "o": 10
