@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T09:23:49.156Z",
+ "generatedAt": "2026-12-18T00:06:37.237Z",
  "source": "AWS Price List Bulk API (AmazonBedrock + AmazonBedrockFoundationModels)",
  "publicationDate": "2026-12-11T20:40:13Z",
  "rows": [
@@ -2921,69 +2921,6 @@
   },
   {
    "p": "Anthropic",
-   "m": "Claude",
-   "r": [
-    "ap-northeast-1"
-   ],
-   "i": 8,
-   "o": 24
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude",
-   "r": [
-    "ap-southeast-1"
-   ],
-   "i": 8,
-   "o": 24
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude",
-   "r": [
-    "eu-central-1"
-   ],
-   "i": 8,
-   "o": 24
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude",
-   "r": [
-    "us-east-1"
-   ],
-   "i": 8,
-   "o": 24
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude",
-   "r": [
-    "us-west-2"
-   ],
-   "i": 8,
-   "o": 24
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude (100K)",
-   "r": [
-    "us-east-1"
-   ],
-   "i": 22.04,
-   "o": 65.36
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude (100K)",
-   "r": [
-    "us-west-2"
-   ],
-   "i": 22.04,
-   "o": 65.36
-  },
-  {
-   "p": "Anthropic",
    "m": "Claude 2.0",
    "r": [
     "us-east-1"
@@ -3022,127 +2959,10 @@
    "p": "Anthropic",
    "m": "Claude 3 Haiku",
    "r": [
-    "ap-northeast-1"
-   ],
-   "i": 0.25,
-   "o": 1.25
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3 Haiku",
-   "r": [
-    "ap-northeast-2"
-   ],
-   "i": 0.25,
-   "o": 1.25
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3 Haiku",
-   "r": [
-    "ap-south-1"
-   ],
-   "i": 0.25,
-   "o": 1.25
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3 Haiku",
-   "r": [
-    "ap-southeast-1"
-   ],
-   "i": 0.25,
-   "o": 1.25
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3 Haiku",
-   "r": [
-    "ap-southeast-2"
-   ],
-   "i": 0.25,
-   "o": 1.25
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3 Haiku",
-   "r": [
-    "ca-central-1"
-   ],
-   "i": 0.25,
-   "o": 1.25
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3 Haiku",
-   "r": [
-    "eu-central-1"
-   ],
-   "i": 0.25,
-   "o": 1.25
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3 Haiku",
-   "r": [
-    "eu-central-2"
-   ],
-   "i": 0.25,
-   "o": 1.25
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3 Haiku",
-   "r": [
-    "eu-west-1"
-   ],
-   "i": 0.25,
-   "o": 1.25
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3 Haiku",
-   "r": [
-    "eu-west-2"
-   ],
-   "i": 0.25,
-   "o": 1.25
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3 Haiku",
-   "r": [
-    "eu-west-3"
-   ],
-   "i": 0.25,
-   "o": 1.25
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3 Haiku",
-   "r": [
-    "sa-east-1"
-   ],
-   "i": 0.25,
-   "o": 1.25
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3 Haiku",
-   "r": [
     "us-east-1"
    ],
    "i": 0.25,
-   "o": 1.25
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3 Haiku",
-   "r": [
-    "us-east-2"
-   ],
-   "i": 0.25,
-   "o": 1.25
+   "o": null
   },
   {
    "p": "Anthropic",
@@ -3151,277 +2971,7 @@
     "us-west-2"
    ],
    "i": 0.25,
-   "o": 1.25
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3 Haiku (バッチ)",
-   "r": [
-    "ap-northeast-1"
-   ],
-   "i": 0.125,
-   "o": 0.625
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3 Haiku (バッチ)",
-   "r": [
-    "ap-northeast-2"
-   ],
-   "i": 0.125,
-   "o": 0.625
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3 Haiku (バッチ)",
-   "r": [
-    "ap-south-1"
-   ],
-   "i": 0.125,
-   "o": 0.625
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3 Haiku (バッチ)",
-   "r": [
-    "ap-southeast-1"
-   ],
-   "i": 0.125,
-   "o": 0.625
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3 Haiku (バッチ)",
-   "r": [
-    "ap-southeast-2"
-   ],
-   "i": 0.125,
-   "o": 0.625
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3 Haiku (バッチ)",
-   "r": [
-    "ca-central-1"
-   ],
-   "i": 0.125,
-   "o": 0.625
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3 Haiku (バッチ)",
-   "r": [
-    "eu-central-1"
-   ],
-   "i": 0.125,
-   "o": 0.625
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3 Haiku (バッチ)",
-   "r": [
-    "eu-central-2"
-   ],
-   "i": 0.125,
-   "o": 0.625
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3 Haiku (バッチ)",
-   "r": [
-    "eu-west-1"
-   ],
-   "i": 0.125,
-   "o": 0.625
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3 Haiku (バッチ)",
-   "r": [
-    "eu-west-2"
-   ],
-   "i": 0.125,
-   "o": 0.625
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3 Haiku (バッチ)",
-   "r": [
-    "eu-west-3"
-   ],
-   "i": 0.125,
-   "o": 0.625
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3 Haiku (バッチ)",
-   "r": [
-    "sa-east-1"
-   ],
-   "i": 0.125,
-   "o": 0.625
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3 Haiku (バッチ)",
-   "r": [
-    "us-east-1"
-   ],
-   "i": 0.125,
-   "o": 0.625
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3 Haiku (バッチ)",
-   "r": [
-    "us-east-2"
-   ],
-   "i": 0.125,
-   "o": 0.625
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3 Haiku (バッチ)",
-   "r": [
-    "us-west-2"
-   ],
-   "i": 0.125,
-   "o": 0.625
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3 Opus",
-   "r": [
-    "us-east-1"
-   ],
-   "i": 15,
-   "o": 75
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3 Opus",
-   "r": [
-    "us-west-2"
-   ],
-   "i": 15,
-   "o": 75
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3 Opus (バッチ)",
-   "r": [
-    "us-east-1"
-   ],
-   "i": 7.5,
-   "o": 37.5
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3 Opus (バッチ)",
-   "r": [
-    "us-west-2"
-   ],
-   "i": 7.5,
-   "o": 37.5
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3 Sonnet",
-   "r": [
-    "ap-northeast-1"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3 Sonnet",
-   "r": [
-    "ap-northeast-2"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3 Sonnet",
-   "r": [
-    "ap-south-1"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3 Sonnet",
-   "r": [
-    "ap-southeast-1"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3 Sonnet",
-   "r": [
-    "ap-southeast-2"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3 Sonnet",
-   "r": [
-    "ca-central-1"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3 Sonnet",
-   "r": [
-    "eu-central-1"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3 Sonnet",
-   "r": [
-    "eu-west-1"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3 Sonnet",
-   "r": [
-    "eu-west-2"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3 Sonnet",
-   "r": [
-    "eu-west-3"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3 Sonnet",
-   "r": [
-    "sa-east-1"
-   ],
-   "i": 3,
-   "o": 15
+   "o": null
   },
   {
    "p": "Anthropic",
@@ -3430,7 +2980,7 @@
     "us-east-1"
    ],
    "i": 3,
-   "o": 15
+   "o": null
   },
   {
    "p": "Anthropic",
@@ -3439,898 +2989,7 @@
     "us-west-2"
    ],
    "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3 Sonnet (バッチ)",
-   "r": [
-    "ap-northeast-1"
-   ],
-   "i": 1.5,
-   "o": 7.5
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3 Sonnet (バッチ)",
-   "r": [
-    "ap-northeast-2"
-   ],
-   "i": 1.5,
-   "o": 7.5
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3 Sonnet (バッチ)",
-   "r": [
-    "ap-south-1"
-   ],
-   "i": 1.5,
-   "o": 7.5
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3 Sonnet (バッチ)",
-   "r": [
-    "ap-southeast-1"
-   ],
-   "i": 1.5,
-   "o": 7.5
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3 Sonnet (バッチ)",
-   "r": [
-    "ap-southeast-2"
-   ],
-   "i": 1.5,
-   "o": 7.5
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3 Sonnet (バッチ)",
-   "r": [
-    "ca-central-1"
-   ],
-   "i": 1.5,
-   "o": 7.5
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3 Sonnet (バッチ)",
-   "r": [
-    "eu-central-1"
-   ],
-   "i": 1.5,
-   "o": 7.5
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3 Sonnet (バッチ)",
-   "r": [
-    "eu-west-1"
-   ],
-   "i": 1.5,
-   "o": 7.5
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3 Sonnet (バッチ)",
-   "r": [
-    "eu-west-2"
-   ],
-   "i": 1.5,
-   "o": 7.5
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3 Sonnet (バッチ)",
-   "r": [
-    "eu-west-3"
-   ],
-   "i": 1.5,
-   "o": 7.5
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3 Sonnet (バッチ)",
-   "r": [
-    "sa-east-1"
-   ],
-   "i": 1.5,
-   "o": 7.5
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3 Sonnet (バッチ)",
-   "r": [
-    "us-east-1"
-   ],
-   "i": 1.5,
-   "o": 7.5
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3 Sonnet (バッチ)",
-   "r": [
-    "us-west-2"
-   ],
-   "i": 1.5,
-   "o": 7.5
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.5 Haiku",
-   "r": [
-    "us-east-1"
-   ],
-   "i": 0.8,
-   "o": 5
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.5 Haiku",
-   "r": [
-    "us-east-2"
-   ],
-   "i": 0.8,
-   "o": 5
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.5 Haiku",
-   "r": [
-    "us-west-2"
-   ],
-   "i": 0.8,
-   "o": 4
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.5 Haiku (バッチ)",
-   "r": [
-    "us-east-1"
-   ],
-   "i": 0.4,
-   "o": 2
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.5 Haiku (バッチ)",
-   "r": [
-    "us-west-2"
-   ],
-   "i": 0.4,
-   "o": 2
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.5 Sonnet",
-   "r": [
-    "ap-northeast-1"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.5 Sonnet",
-   "r": [
-    "ap-northeast-2"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.5 Sonnet",
-   "r": [
-    "ap-south-1"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.5 Sonnet",
-   "r": [
-    "ap-southeast-1"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.5 Sonnet",
-   "r": [
-    "ap-southeast-2"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.5 Sonnet",
-   "r": [
-    "eu-central-1"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.5 Sonnet",
-   "r": [
-    "eu-central-2"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.5 Sonnet",
-   "r": [
-    "eu-west-1"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.5 Sonnet",
-   "r": [
-    "eu-west-3"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.5 Sonnet",
-   "r": [
-    "us-east-1"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.5 Sonnet",
-   "r": [
-    "us-east-2"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.5 Sonnet",
-   "r": [
-    "us-west-2"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.5 Sonnet (バッチ)",
-   "r": [
-    "ap-northeast-1"
-   ],
-   "i": 1.5,
-   "o": 7.5
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.5 Sonnet (バッチ)",
-   "r": [
-    "ap-northeast-2"
-   ],
-   "i": 1.5,
-   "o": 7.5
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.5 Sonnet (バッチ)",
-   "r": [
-    "ap-south-1"
-   ],
-   "i": 1.5,
-   "o": 7.5
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.5 Sonnet (バッチ)",
-   "r": [
-    "ap-southeast-1"
-   ],
-   "i": 1.5,
-   "o": 7.5
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.5 Sonnet (バッチ)",
-   "r": [
-    "ap-southeast-2"
-   ],
-   "i": 1.5,
-   "o": 7.5
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.5 Sonnet (バッチ)",
-   "r": [
-    "eu-central-1"
-   ],
-   "i": 1.5,
-   "o": 7.5
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.5 Sonnet (バッチ)",
-   "r": [
-    "eu-central-2"
-   ],
-   "i": 1.5,
-   "o": 7.5
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.5 Sonnet (バッチ)",
-   "r": [
-    "us-east-1"
-   ],
-   "i": 1.5,
-   "o": 7.5
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.5 Sonnet (バッチ)",
-   "r": [
-    "us-east-2"
-   ],
-   "i": 1.5,
-   "o": 7.5
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.5 Sonnet (バッチ)",
-   "r": [
-    "us-west-2"
-   ],
-   "i": 1.5,
-   "o": 7.5
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.5 Sonnet v2",
-   "r": [
-    "ap-northeast-1"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.5 Sonnet v2",
-   "r": [
-    "ap-northeast-2"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.5 Sonnet v2",
-   "r": [
-    "ap-northeast-3"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.5 Sonnet v2",
-   "r": [
-    "ap-south-1"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.5 Sonnet v2",
-   "r": [
-    "ap-south-2"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.5 Sonnet v2",
-   "r": [
-    "ap-southeast-1"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.5 Sonnet v2",
-   "r": [
-    "ap-southeast-2"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.5 Sonnet v2",
-   "r": [
-    "eu-north-1"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.5 Sonnet v2",
-   "r": [
-    "eu-south-1"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.5 Sonnet v2",
-   "r": [
-    "eu-south-2"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.5 Sonnet v2",
-   "r": [
-    "eu-west-1"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.5 Sonnet v2",
-   "r": [
-    "eu-west-3"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.5 Sonnet v2",
-   "r": [
-    "us-east-1"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.5 Sonnet v2",
-   "r": [
-    "us-east-2"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.5 Sonnet v2",
-   "r": [
-    "us-west-2"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.5 Sonnet v2 (バッチ)",
-   "r": [
-    "ap-northeast-1"
-   ],
-   "i": 1.5,
-   "o": 7.5
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.5 Sonnet v2 (バッチ)",
-   "r": [
-    "ap-northeast-2"
-   ],
-   "i": 1.5,
-   "o": 7.5
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.5 Sonnet v2 (バッチ)",
-   "r": [
-    "ap-northeast-3"
-   ],
-   "i": 1.5,
-   "o": 7.5
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.5 Sonnet v2 (バッチ)",
-   "r": [
-    "ap-south-1"
-   ],
-   "i": 1.5,
-   "o": 7.5
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.5 Sonnet v2 (バッチ)",
-   "r": [
-    "ap-south-2"
-   ],
-   "i": 1.5,
-   "o": 7.5
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.5 Sonnet v2 (バッチ)",
-   "r": [
-    "ap-southeast-1"
-   ],
-   "i": 1.5,
-   "o": 7.5
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.5 Sonnet v2 (バッチ)",
-   "r": [
-    "ap-southeast-2"
-   ],
-   "i": 1.5,
-   "o": 7.5
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.5 Sonnet v2 (バッチ)",
-   "r": [
-    "eu-north-1"
-   ],
-   "i": 1.5,
-   "o": 7.5
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.5 Sonnet v2 (バッチ)",
-   "r": [
-    "eu-south-1"
-   ],
-   "i": 1.5,
-   "o": 7.5
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.5 Sonnet v2 (バッチ)",
-   "r": [
-    "eu-south-2"
-   ],
-   "i": 1.5,
-   "o": 7.5
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.5 Sonnet v2 (バッチ)",
-   "r": [
-    "eu-west-1"
-   ],
-   "i": 1.5,
-   "o": 7.5
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.5 Sonnet v2 (バッチ)",
-   "r": [
-    "eu-west-3"
-   ],
-   "i": 1.5,
-   "o": 7.5
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.5 Sonnet v2 (バッチ)",
-   "r": [
-    "us-east-1"
-   ],
-   "i": 1.5,
-   "o": 7.5
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.5 Sonnet v2 (バッチ)",
-   "r": [
-    "us-east-2"
-   ],
-   "i": 1.5,
-   "o": 7.5
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.5 Sonnet v2 (バッチ)",
-   "r": [
-    "us-west-2"
-   ],
-   "i": 1.5,
-   "o": 7.5
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.7 Sonnet",
-   "r": [
-    "ap-northeast-1"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.7 Sonnet",
-   "r": [
-    "ap-northeast-2"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.7 Sonnet",
-   "r": [
-    "ap-northeast-3"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.7 Sonnet",
-   "r": [
-    "ap-south-1"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.7 Sonnet",
-   "r": [
-    "ap-south-2"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.7 Sonnet",
-   "r": [
-    "ap-southeast-1"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.7 Sonnet",
-   "r": [
-    "ap-southeast-2"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.7 Sonnet",
-   "r": [
-    "eu-central-1"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.7 Sonnet",
-   "r": [
-    "eu-north-1"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.7 Sonnet",
-   "r": [
-    "eu-west-1"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.7 Sonnet",
-   "r": [
-    "eu-west-2"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.7 Sonnet",
-   "r": [
-    "eu-west-3"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.7 Sonnet",
-   "r": [
-    "us-east-1"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.7 Sonnet",
-   "r": [
-    "us-east-2"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.7 Sonnet",
-   "r": [
-    "us-west-2"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.7 Sonnet (バッチ)",
-   "r": [
-    "ap-northeast-1"
-   ],
-   "i": 1.5,
-   "o": 7.5
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.7 Sonnet (バッチ)",
-   "r": [
-    "ap-northeast-2"
-   ],
-   "i": 1.5,
-   "o": 7.5
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.7 Sonnet (バッチ)",
-   "r": [
-    "ap-northeast-3"
-   ],
-   "i": 1.5,
-   "o": 7.5
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.7 Sonnet (バッチ)",
-   "r": [
-    "ap-south-1"
-   ],
-   "i": 1.5,
-   "o": 7.5
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.7 Sonnet (バッチ)",
-   "r": [
-    "ap-south-2"
-   ],
-   "i": 1.5,
-   "o": 7.5
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.7 Sonnet (バッチ)",
-   "r": [
-    "ap-southeast-1"
-   ],
-   "i": 1.5,
-   "o": 7.5
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.7 Sonnet (バッチ)",
-   "r": [
-    "ap-southeast-2"
-   ],
-   "i": 1.5,
-   "o": 7.5
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.7 Sonnet (バッチ)",
-   "r": [
-    "eu-central-1"
-   ],
-   "i": 1.5,
-   "o": 7.5
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.7 Sonnet (バッチ)",
-   "r": [
-    "eu-north-1"
-   ],
-   "i": 1.5,
-   "o": 7.5
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.7 Sonnet (バッチ)",
-   "r": [
-    "eu-west-1"
-   ],
-   "i": 1.5,
-   "o": 7.5
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.7 Sonnet (バッチ)",
-   "r": [
-    "eu-west-3"
-   ],
-   "i": 1.5,
-   "o": 7.5
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.7 Sonnet (バッチ)",
-   "r": [
-    "us-east-1"
-   ],
-   "i": 1.5,
-   "o": 7.5
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.7 Sonnet (バッチ)",
-   "r": [
-    "us-east-2"
-   ],
-   "i": 1.5,
-   "o": 7.5
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude 3.7 Sonnet (バッチ)",
-   "r": [
-    "us-west-2"
-   ],
-   "i": 1.5,
-   "o": 7.5
+   "o": null
   },
   {
    "p": "Anthropic",
@@ -6210,7 +4869,7 @@
    "r": [
     "ap-northeast-1"
    ],
-   "i": 0.55,
+   "i": 0.11,
    "o": 2.75
   },
   {
@@ -6238,7 +4897,7 @@
     "ap-south-2"
    ],
    "i": 0.55,
-   "o": 0.55
+   "o": 2.75
   },
   {
    "p": "Anthropic",
@@ -6283,7 +4942,7 @@
     "eu-central-1"
    ],
    "i": 0.11,
-   "o": 0.55
+   "o": 2.75
   },
   {
    "p": "Anthropic",
@@ -6291,7 +4950,7 @@
    "r": [
     "eu-central-2"
    ],
-   "i": 0.11,
+   "i": 0.55,
    "o": 2.75
   },
   {
@@ -6300,8 +4959,8 @@
    "r": [
     "eu-north-1"
    ],
-   "i": 0.55,
-   "o": 0.55
+   "i": 0.11,
+   "o": 2.75
   },
   {
    "p": "Anthropic",
@@ -6318,7 +4977,7 @@
    "r": [
     "eu-south-2"
    ],
-   "i": 0.11,
+   "i": 0.55,
    "o": 2.75
   },
   {
@@ -6327,7 +4986,7 @@
    "r": [
     "eu-west-1"
    ],
-   "i": 0.11,
+   "i": 0.55,
    "o": 2.75
   },
   {
@@ -6346,7 +5005,7 @@
     "eu-west-3"
    ],
    "i": 0.11,
-   "o": 2.75
+   "o": 0.55
   },
   {
    "p": "Anthropic",
@@ -6381,7 +5040,7 @@
    "r": [
     "us-west-2"
    ],
-   "i": 0.11,
+   "i": 0.55,
    "o": 0.55
   },
   {
@@ -6391,7 +5050,7 @@
     "af-south-1"
    ],
    "i": 0.1,
-   "o": 0.5
+   "o": 2.5
   },
   {
    "p": "Anthropic",
@@ -6409,7 +5068,7 @@
     "ap-northeast-1"
    ],
    "i": 0.5,
-   "o": 0.5
+   "o": 2.5
   },
   {
    "p": "Anthropic",
@@ -6418,7 +5077,7 @@
     "ap-northeast-2"
    ],
    "i": 0.1,
-   "o": 2.5
+   "o": 0.5
   },
   {
    "p": "Anthropic",
@@ -6427,7 +5086,7 @@
     "ap-northeast-3"
    ],
    "i": 0.1,
-   "o": 2.5
+   "o": 0.5
   },
   {
    "p": "Anthropic",
@@ -6435,7 +5094,7 @@
    "r": [
     "ap-south-1"
    ],
-   "i": 0.5,
+   "i": 0.1,
    "o": 2.5
   },
   {
@@ -6444,7 +5103,7 @@
    "r": [
     "ap-south-2"
    ],
-   "i": 0.1,
+   "i": 0.5,
    "o": 0.5
   },
   {
@@ -6453,7 +5112,7 @@
    "r": [
     "ap-southeast-1"
    ],
-   "i": 0.1,
+   "i": 0.5,
    "o": 0.5
   },
   {
@@ -6471,7 +5130,7 @@
    "r": [
     "ap-southeast-3"
    ],
-   "i": 0.5,
+   "i": 0.1,
    "o": 0.5
   },
   {
@@ -6516,7 +5175,7 @@
    "r": [
     "ca-central-1"
    ],
-   "i": 0.5,
+   "i": 0.1,
    "o": 0.5
   },
   {
@@ -6525,7 +5184,7 @@
    "r": [
     "ca-west-1"
    ],
-   "i": 0.5,
+   "i": 0.1,
    "o": 0.5
   },
   {
@@ -6552,15 +5211,6 @@
    "r": [
     "eu-north-1"
    ],
-   "i": 0.5,
-   "o": 2.5
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude Haiku 5.5 (クロスリージョン)",
-   "r": [
-    "eu-south-1"
-   ],
    "i": 0.1,
    "o": 0.5
   },
@@ -6568,10 +5218,19 @@
    "p": "Anthropic",
    "m": "Claude Haiku 5.5 (クロスリージョン)",
    "r": [
-    "eu-south-2"
+    "eu-south-1"
    ],
    "i": 0.5,
    "o": 2.5
+  },
+  {
+   "p": "Anthropic",
+   "m": "Claude Haiku 5.5 (クロスリージョン)",
+   "r": [
+    "eu-south-2"
+   ],
+   "i": 0.1,
+   "o": 0.5
   },
   {
    "p": "Anthropic",
@@ -6598,7 +5257,7 @@
     "eu-west-3"
    ],
    "i": 0.1,
-   "o": 2.5
+   "o": 0.5
   },
   {
    "p": "Anthropic",
@@ -6607,7 +5266,7 @@
     "il-central-1"
    ],
    "i": 0.1,
-   "o": 0.5
+   "o": 2.5
   },
   {
    "p": "Anthropic",
@@ -6616,7 +5275,7 @@
     "me-central-1"
    ],
    "i": 0.1,
-   "o": 2.5
+   "o": 0.5
   },
   {
    "p": "Anthropic",
@@ -6642,7 +5301,7 @@
    "r": [
     "sa-east-1"
    ],
-   "i": 0.1,
+   "i": 0.5,
    "o": 2.5
   },
   {
@@ -6670,7 +5329,7 @@
     "us-west-1"
    ],
    "i": 0.1,
-   "o": 0.5
+   "o": 2.5
   },
   {
    "p": "Anthropic",
@@ -6678,44 +5337,17 @@
    "r": [
     "us-west-2"
    ],
-   "i": 0.5,
+   "i": 0.1,
    "o": 2.5
   },
   {
    "p": "Anthropic",
    "m": "Claude Instant",
    "r": [
-    "ap-northeast-1"
-   ],
-   "i": 0.8,
-   "o": 2.4
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude Instant",
-   "r": [
-    "ap-southeast-1"
-   ],
-   "i": 0.8,
-   "o": 2.4
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude Instant",
-   "r": [
-    "eu-central-1"
-   ],
-   "i": 0.8,
-   "o": 2.4
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude Instant",
-   "r": [
     "us-east-1"
    ],
    "i": 0.8,
-   "o": 2.4
+   "o": null
   },
   {
    "p": "Anthropic",
@@ -6724,25 +5356,7 @@
     "us-west-2"
    ],
    "i": 0.8,
-   "o": 2.4
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude Instant (100K)",
-   "r": [
-    "us-east-1"
-   ],
-   "i": 3.26,
-   "o": 11.02
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude Instant (100K)",
-   "r": [
-    "us-west-2"
-   ],
-   "i": 3.26,
-   "o": 11.02
+   "o": null
   },
   {
    "p": "Anthropic",
@@ -7529,78 +6143,6 @@
   },
   {
    "p": "Anthropic",
-   "m": "Claude Mythos Preview",
-   "r": [
-    "ap-southeast-4"
-   ],
-   "i": 27.5,
-   "o": 137.5
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude Mythos Preview",
-   "r": [
-    "us-east-1"
-   ],
-   "i": 27.5,
-   "o": 137.5
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude Opus 4",
-   "r": [
-    "us-east-1"
-   ],
-   "i": 15,
-   "o": 75
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude Opus 4",
-   "r": [
-    "us-east-2"
-   ],
-   "i": 15,
-   "o": 75
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude Opus 4",
-   "r": [
-    "us-west-2"
-   ],
-   "i": 15,
-   "o": 75
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude Opus 4 (バッチ)",
-   "r": [
-    "us-east-1"
-   ],
-   "i": 7.5,
-   "o": 37.5
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude Opus 4 (バッチ)",
-   "r": [
-    "us-east-2"
-   ],
-   "i": 7.5,
-   "o": 37.5
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude Opus 4 (バッチ)",
-   "r": [
-    "us-west-2"
-   ],
-   "i": 7.5,
-   "o": 37.5
-  },
-  {
-   "p": "Anthropic",
    "m": "Claude Opus 4.1",
    "r": [
     "us-east-1"
@@ -10712,339 +9254,6 @@
    ],
    "i": 4,
    "o": 20
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude Sonnet 4",
-   "r": [
-    "ap-east-2"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude Sonnet 4",
-   "r": [
-    "ap-northeast-1"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude Sonnet 4",
-   "r": [
-    "ap-northeast-2"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude Sonnet 4",
-   "r": [
-    "ap-northeast-3"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude Sonnet 4",
-   "r": [
-    "ap-south-1"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude Sonnet 4",
-   "r": [
-    "ap-south-2"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude Sonnet 4",
-   "r": [
-    "ap-southeast-1"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude Sonnet 4",
-   "r": [
-    "ap-southeast-2"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude Sonnet 4",
-   "r": [
-    "ap-southeast-5"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude Sonnet 4",
-   "r": [
-    "ap-southeast-7"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude Sonnet 4",
-   "r": [
-    "eu-central-1"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude Sonnet 4",
-   "r": [
-    "eu-north-1"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude Sonnet 4",
-   "r": [
-    "eu-south-1"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude Sonnet 4",
-   "r": [
-    "eu-south-2"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude Sonnet 4",
-   "r": [
-    "eu-west-1"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude Sonnet 4",
-   "r": [
-    "eu-west-3"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude Sonnet 4",
-   "r": [
-    "il-central-1"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude Sonnet 4",
-   "r": [
-    "me-central-1"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude Sonnet 4",
-   "r": [
-    "us-east-1"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude Sonnet 4",
-   "r": [
-    "us-east-2"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude Sonnet 4",
-   "r": [
-    "us-west-1"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude Sonnet 4",
-   "r": [
-    "us-west-2"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude Sonnet 4 (クロスリージョン)",
-   "r": [
-    "ap-northeast-1"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude Sonnet 4 (クロスリージョン)",
-   "r": [
-    "eu-west-1"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude Sonnet 4 (クロスリージョン)",
-   "r": [
-    "us-east-1"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude Sonnet 4 (クロスリージョン)",
-   "r": [
-    "us-east-2"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude Sonnet 4 (クロスリージョン)",
-   "r": [
-    "us-west-2"
-   ],
-   "i": 3,
-   "o": 15
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude Sonnet 4 (バッチ)",
-   "r": [
-    "ap-northeast-1"
-   ],
-   "i": 1.5,
-   "o": 7.5
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude Sonnet 4 (バッチ)",
-   "r": [
-    "ap-northeast-2"
-   ],
-   "i": 1.5,
-   "o": 7.5
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude Sonnet 4 (バッチ)",
-   "r": [
-    "ap-south-1"
-   ],
-   "i": 1.5,
-   "o": 7.5
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude Sonnet 4 (バッチ)",
-   "r": [
-    "ap-south-2"
-   ],
-   "i": 1.5,
-   "o": 7.5
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude Sonnet 4 (バッチ)",
-   "r": [
-    "ap-southeast-1"
-   ],
-   "i": 1.5,
-   "o": 7.5
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude Sonnet 4 (バッチ)",
-   "r": [
-    "ap-southeast-2"
-   ],
-   "i": 1.5,
-   "o": 7.5
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude Sonnet 4 (バッチ)",
-   "r": [
-    "us-east-1"
-   ],
-   "i": 1.5,
-   "o": 7.5
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude Sonnet 4 (バッチ)",
-   "r": [
-    "us-east-2"
-   ],
-   "i": 1.5,
-   "o": 7.5
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude Sonnet 4 (バッチ)",
-   "r": [
-    "us-west-1"
-   ],
-   "i": 1.5,
-   "o": 7.5
-  },
-  {
-   "p": "Anthropic",
-   "m": "Claude Sonnet 4 (バッチ)",
-   "r": [
-    "us-west-2"
-   ],
-   "i": 1.5,
-   "o": 7.5
   },
   {
    "p": "Anthropic",
@@ -27046,7 +25255,7 @@
     "ca-central-1"
    ],
    "i": 11,
-   "o": 33
+   "o": 49.5
   },
   {
    "p": "その他",
@@ -27055,7 +25264,7 @@
     "ca-west-1"
    ],
    "i": 5.5,
-   "o": 33
+   "o": 49.5
   },
   {
    "p": "その他",
@@ -27064,7 +25273,7 @@
     "us-east-1"
    ],
    "i": 5.5,
-   "o": 33
+   "o": 49.5
   },
   {
    "p": "その他",
@@ -27072,8 +25281,8 @@
    "r": [
     "us-east-2"
    ],
-   "i": 11,
-   "o": 33
+   "i": 5.5,
+   "o": 49.5
   },
   {
    "p": "その他",
@@ -27090,7 +25299,7 @@
    "r": [
     "us-west-2"
    ],
-   "i": 11,
+   "i": 5.5,
    "o": 33
   },
   {
@@ -27099,8 +25308,8 @@
    "r": [
     "af-south-1"
    ],
-   "i": 5,
-   "o": 45
+   "i": 10,
+   "o": 30
   },
   {
    "p": "その他",
@@ -27127,7 +25336,7 @@
     "ap-northeast-2"
    ],
    "i": 5,
-   "o": 45
+   "o": 30
   },
   {
    "p": "その他",
@@ -27136,7 +25345,7 @@
     "ap-northeast-3"
    ],
    "i": 10,
-   "o": 30
+   "o": 45
   },
   {
    "p": "その他",
@@ -27145,7 +25354,7 @@
     "ap-south-1"
    ],
    "i": 5,
-   "o": 30
+   "o": 45
   },
   {
    "p": "その他",
@@ -27162,8 +25371,8 @@
    "r": [
     "ap-southeast-1"
    ],
-   "i": 10,
-   "o": 30
+   "i": 5,
+   "o": 45
   },
   {
    "p": "その他",
@@ -27180,7 +25389,7 @@
    "r": [
     "ap-southeast-3"
    ],
-   "i": 10,
+   "i": 5,
    "o": 30
   },
   {
@@ -27216,7 +25425,7 @@
    "r": [
     "ap-southeast-7"
    ],
-   "i": 10,
+   "i": 5,
    "o": 30
   },
   {
@@ -27225,7 +25434,7 @@
    "r": [
     "ca-central-1"
    ],
-   "i": 5,
+   "i": 10,
    "o": 30
   },
   {
@@ -27253,7 +25462,7 @@
     "eu-central-2"
    ],
    "i": 5,
-   "o": 30
+   "o": 45
   },
   {
    "p": "その他",
@@ -27262,7 +25471,7 @@
     "eu-north-1"
    ],
    "i": 10,
-   "o": 45
+   "o": 30
   },
   {
    "p": "その他",
@@ -27289,7 +25498,7 @@
     "eu-west-1"
    ],
    "i": 5,
-   "o": 45
+   "o": 30
   },
   {
    "p": "その他",
@@ -27307,7 +25516,7 @@
     "eu-west-3"
    ],
    "i": 10,
-   "o": 30
+   "o": 45
   },
   {
    "p": "その他",
@@ -27325,7 +25534,7 @@
     "me-central-1"
    ],
    "i": 10,
-   "o": 45
+   "o": 30
   },
   {
    "p": "その他",
@@ -27333,7 +25542,7 @@
    "r": [
     "me-south-1"
    ],
-   "i": 5,
+   "i": 10,
    "o": 45
   },
   {
@@ -27342,8 +25551,8 @@
    "r": [
     "sa-east-1"
    ],
-   "i": 5,
-   "o": 45
+   "i": 10,
+   "o": 30
   },
   {
    "p": "その他",
@@ -27360,7 +25569,7 @@
    "r": [
     "us-east-2"
    ],
-   "i": 10,
+   "i": 5,
    "o": 45
   },
   {
@@ -27369,7 +25578,7 @@
    "r": [
     "us-west-1"
    ],
-   "i": 10,
+   "i": 5,
    "o": 30
   },
   {
@@ -27379,7 +25588,7 @@
     "us-west-2"
    ],
    "i": 5,
-   "o": 30
+   "o": 45
   },
   {
    "p": "その他",
@@ -27397,7 +25606,7 @@
     "ca-west-1"
    ],
    "i": 0.11,
-   "o": 0.825
+   "o": 0.55
   },
   {
    "p": "その他",
@@ -27424,7 +25633,7 @@
     "us-east-2"
    ],
    "i": 0.11,
-   "o": 0.825
+   "o": 0.55
   },
   {
    "p": "その他",
@@ -27450,7 +25659,7 @@
    "r": [
     "af-south-1"
    ],
-   "i": 0.1,
+   "i": 0.2,
    "o": 0.5
   },
   {
@@ -27496,7 +25705,7 @@
     "ap-south-1"
    ],
    "i": 0.1,
-   "o": 0.5
+   "o": 0.75
   },
   {
    "p": "その他",
@@ -27531,8 +25740,8 @@
    "r": [
     "ap-southeast-3"
    ],
-   "i": 0.2,
-   "o": 0.5
+   "i": 0.1,
+   "o": 0.75
   },
   {
    "p": "その他",
@@ -27549,8 +25758,8 @@
    "r": [
     "ap-southeast-5"
    ],
-   "i": 0.2,
-   "o": 0.5
+   "i": 0.1,
+   "o": 0.75
   },
   {
    "p": "その他",
@@ -27568,7 +25777,7 @@
     "ap-southeast-7"
    ],
    "i": 0.2,
-   "o": 0.75
+   "o": 0.5
   },
   {
    "p": "その他",
@@ -27577,7 +25786,7 @@
     "ca-central-1"
    ],
    "i": 0.1,
-   "o": 0.75
+   "o": 0.5
   },
   {
    "p": "その他",
@@ -27585,7 +25794,7 @@
    "r": [
     "ca-west-1"
    ],
-   "i": 0.1,
+   "i": 0.2,
    "o": 0.5
   },
   {
@@ -27621,7 +25830,7 @@
    "r": [
     "eu-south-1"
    ],
-   "i": 0.2,
+   "i": 0.1,
    "o": 0.75
   },
   {
@@ -27639,7 +25848,7 @@
    "r": [
     "eu-west-1"
    ],
-   "i": 0.2,
+   "i": 0.1,
    "o": 0.75
   },
   {
@@ -27676,7 +25885,7 @@
     "mx-central-1"
    ],
    "i": 0.2,
-   "o": 0.5
+   "o": 0.75
   },
   {
    "p": "その他",
@@ -27765,7 +25974,7 @@
    "r": [
     "us-east-1"
    ],
-   "i": 4.4,
+   "i": 2.2,
    "o": 16.5
   },
   {
@@ -27774,7 +25983,7 @@
    "r": [
     "us-east-2"
    ],
-   "i": 4.4,
+   "i": 2.2,
    "o": 11
   },
   {
@@ -27784,7 +25993,7 @@
     "us-west-1"
    ],
    "i": 4.4,
-   "o": 16.5
+   "o": 11
   },
   {
    "p": "その他",
@@ -27802,7 +26011,7 @@
     "af-south-1"
    ],
    "i": 2,
-   "o": 15
+   "o": 10
   },
   {
    "p": "その他",
@@ -27819,7 +26028,7 @@
    "r": [
     "ap-northeast-1"
    ],
-   "i": 2,
+   "i": 4,
    "o": 10
   },
   {
@@ -27837,7 +26046,7 @@
    "r": [
     "ap-northeast-3"
    ],
-   "i": 4,
+   "i": 2,
    "o": 15
   },
   {
@@ -27882,7 +26091,7 @@
    "r": [
     "ap-southeast-3"
    ],
-   "i": 2,
+   "i": 4,
    "o": 10
   },
   {
@@ -27900,7 +26109,7 @@
    "r": [
     "ap-southeast-5"
    ],
-   "i": 4,
+   "i": 2,
    "o": 10
   },
   {
@@ -27928,7 +26137,7 @@
     "ca-central-1"
    ],
    "i": 4,
-   "o": 10
+   "o": 15
   },
   {
    "p": "その他",
@@ -27937,7 +26146,7 @@
     "ca-west-1"
    ],
    "i": 4,
-   "o": 10
+   "o": 15
   },
   {
    "p": "その他",
@@ -27963,7 +26172,7 @@
    "r": [
     "eu-north-1"
    ],
-   "i": 2,
+   "i": 4,
    "o": 15
   },
   {
@@ -27972,8 +26181,8 @@
    "r": [
     "eu-south-1"
    ],
-   "i": 2,
-   "o": 15
+   "i": 4,
+   "o": 10
   },
   {
    "p": "その他",
@@ -27982,7 +26191,7 @@
     "eu-south-2"
    ],
    "i": 2,
-   "o": 10
+   "o": 15
   },
   {
    "p": "その他",
@@ -28000,7 +26209,7 @@
     "eu-west-2"
    ],
    "i": 2,
-   "o": 15
+   "o": 10
   },
   {
    "p": "その他",
@@ -28027,7 +26236,7 @@
     "mx-central-1"
    ],
    "i": 4,
-   "o": 15
+   "o": 10
   },
   {
    "p": "その他",
@@ -28045,31 +26254,13 @@
     "sa-west-1"
    ],
    "i": 2,
-   "o": 15
-  },
-  {
-   "p": "その他",
-   "m": "OpenAI Daybreak Blue: GPT-6 Sol (クロスリージョン)",
-   "r": [
-    "us-east-1"
-   ],
-   "i": 2,
-   "o": 15
-  },
-  {
-   "p": "その他",
-   "m": "OpenAI Daybreak Blue: GPT-6 Sol (クロスリージョン)",
-   "r": [
-    "us-east-2"
-   ],
-   "i": 2,
    "o": 10
   },
   {
    "p": "その他",
    "m": "OpenAI Daybreak Blue: GPT-6 Sol (クロスリージョン)",
    "r": [
-    "us-west-1"
+    "us-east-1"
    ],
    "i": 4,
    "o": 15
@@ -28078,10 +26269,28 @@
    "p": "その他",
    "m": "OpenAI Daybreak Blue: GPT-6 Sol (クロスリージョン)",
    "r": [
-    "us-west-2"
+    "us-east-2"
+   ],
+   "i": 4,
+   "o": 10
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI Daybreak Blue: GPT-6 Sol (クロスリージョン)",
+   "r": [
+    "us-west-1"
    ],
    "i": 2,
-   "o": 10
+   "o": 15
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI Daybreak Blue: GPT-6 Sol (クロスリージョン)",
+   "r": [
+    "us-west-2"
+   ],
+   "i": 4,
+   "o": 15
   },
   {
    "p": "その他",
@@ -28459,7 +26668,7 @@
     "us-east-1"
    ],
    "i": 22,
-   "o": 110
+   "o": 165
   },
   {
    "p": "その他",
@@ -28468,7 +26677,7 @@
     "us-east-2"
    ],
    "i": 22,
-   "o": 165
+   "o": 110
   },
   {
    "p": "その他",
@@ -28495,7 +26704,7 @@
     "af-south-1"
    ],
    "i": 40,
-   "o": 150
+   "o": 100
   },
   {
    "p": "その他",
@@ -28513,7 +26722,7 @@
     "ap-northeast-1"
    ],
    "i": 20,
-   "o": 100
+   "o": 150
   },
   {
    "p": "その他",
@@ -28521,7 +26730,7 @@
    "r": [
     "ap-northeast-2"
    ],
-   "i": 40,
+   "i": 20,
    "o": 100
   },
   {
@@ -28540,7 +26749,7 @@
     "ap-south-1"
    ],
    "i": 20,
-   "o": 100
+   "o": 150
   },
   {
    "p": "その他",
@@ -28548,8 +26757,8 @@
    "r": [
     "ap-south-2"
    ],
-   "i": 40,
-   "o": 100
+   "i": 20,
+   "o": 150
   },
   {
    "p": "その他",
@@ -28584,7 +26793,7 @@
    "r": [
     "ap-southeast-4"
    ],
-   "i": 40,
+   "i": 20,
    "o": 100
   },
   {
@@ -28630,7 +26839,7 @@
     "ca-west-1"
    ],
    "i": 20,
-   "o": 100
+   "o": 150
   },
   {
    "p": "その他",
@@ -28638,8 +26847,8 @@
    "r": [
     "eu-central-1"
    ],
-   "i": 20,
-   "o": 150
+   "i": 40,
+   "o": 100
   },
   {
    "p": "その他",
@@ -28648,7 +26857,7 @@
     "eu-central-2"
    ],
    "i": 20,
-   "o": 100
+   "o": 150
   },
   {
    "p": "その他",
@@ -28674,8 +26883,8 @@
    "r": [
     "eu-south-2"
    ],
-   "i": 40,
-   "o": 100
+   "i": 20,
+   "o": 150
   },
   {
    "p": "その他",
@@ -28692,7 +26901,7 @@
    "r": [
     "eu-west-2"
    ],
-   "i": 40,
+   "i": 20,
    "o": 150
   },
   {
@@ -28710,7 +26919,7 @@
    "r": [
     "il-central-1"
    ],
-   "i": 40,
+   "i": 20,
    "o": 100
   },
   {
@@ -28720,7 +26929,7 @@
     "mx-central-1"
    ],
    "i": 40,
-   "o": 150
+   "o": 100
   },
   {
    "p": "その他",
@@ -28729,7 +26938,7 @@
     "sa-east-1"
    ],
    "i": 20,
-   "o": 100
+   "o": 150
   },
   {
    "p": "その他",
@@ -28737,7 +26946,7 @@
    "r": [
     "sa-west-1"
    ],
-   "i": 40,
+   "i": 20,
    "o": 150
   },
   {
@@ -28782,7 +26991,7 @@
    "r": [
     "ca-central-1"
    ],
-   "i": 2.75,
+   "i": 5.5,
    "o": 24.75
   },
   {
@@ -28801,7 +27010,7 @@
     "us-east-1"
    ],
    "i": 5.5,
-   "o": 16.5
+   "o": 24.75
   },
   {
    "p": "その他",
@@ -28810,7 +27019,7 @@
     "us-east-2"
    ],
    "i": 2.75,
-   "o": 24.75
+   "o": 16.5
   },
   {
    "p": "その他",
@@ -28845,7 +27054,7 @@
    "r": [
     "ca-west-1"
    ],
-   "i": 11,
+   "i": 5.5,
    "o": 33
   },
   {
@@ -28891,7 +27100,7 @@
     "ap-south-1"
    ],
    "i": 0.22,
-   "o": 1.32
+   "o": 1.98
   },
   {
    "p": "その他",
@@ -28909,7 +27118,7 @@
     "ca-central-1"
    ],
    "i": 0.22,
-   "o": 1.32
+   "o": 1.98
   },
   {
    "p": "その他",
@@ -28926,7 +27135,7 @@
    "r": [
     "us-east-1"
    ],
-   "i": 0.44,
+   "i": 0.22,
    "o": 1.32
   },
   {
@@ -28980,7 +27189,7 @@
    "r": [
     "ap-northeast-1"
    ],
-   "i": 0.2,
+   "i": 0.4,
    "o": 1.2
   },
   {
@@ -29007,7 +27216,7 @@
    "r": [
     "ap-south-1"
    ],
-   "i": 0.4,
+   "i": 0.2,
    "o": 1.8
   },
   {
@@ -29052,7 +27261,7 @@
    "r": [
     "ap-southeast-4"
    ],
-   "i": 0.4,
+   "i": 0.2,
    "o": 1.8
   },
   {
@@ -29061,8 +27270,8 @@
    "r": [
     "ap-southeast-5"
    ],
-   "i": 0.2,
-   "o": 1.8
+   "i": 0.4,
+   "o": 1.2
   },
   {
    "p": "その他",
@@ -29098,7 +27307,7 @@
     "ca-west-1"
    ],
    "i": 0.4,
-   "o": 1.8
+   "o": 1.2
   },
   {
    "p": "その他",
@@ -29116,7 +27325,7 @@
     "eu-central-2"
    ],
    "i": 0.4,
-   "o": 1.8
+   "o": 1.2
   },
   {
    "p": "その他",
@@ -29125,7 +27334,7 @@
     "eu-north-1"
    ],
    "i": 0.4,
-   "o": 1.8
+   "o": 1.2
   },
   {
    "p": "その他",
@@ -29133,7 +27342,7 @@
    "r": [
     "eu-south-1"
    ],
-   "i": 0.4,
+   "i": 0.2,
    "o": 1.8
   },
   {
@@ -29152,7 +27361,7 @@
     "eu-west-1"
    ],
    "i": 0.2,
-   "o": 1.2
+   "o": 1.8
   },
   {
    "p": "その他",
@@ -29161,7 +27370,7 @@
     "eu-west-2"
    ],
    "i": 0.4,
-   "o": 1.2
+   "o": 1.8
   },
   {
    "p": "その他",
@@ -29188,7 +27397,7 @@
     "me-central-1"
    ],
    "i": 0.2,
-   "o": 1.8
+   "o": 1.2
   },
   {
    "p": "その他",
@@ -29215,7 +27424,7 @@
     "us-east-1"
    ],
    "i": 0.2,
-   "o": 1.8
+   "o": 1.2
   },
   {
    "p": "その他",
@@ -29223,7 +27432,7 @@
    "r": [
     "us-east-2"
    ],
-   "i": 0.2,
+   "i": 0.4,
    "o": 1.8
   },
   {
@@ -29232,8 +27441,8 @@
    "r": [
     "us-west-1"
    ],
-   "i": 0.4,
-   "o": 1.2
+   "i": 0.2,
+   "o": 1.8
   },
   {
    "p": "その他",
@@ -29241,7 +27450,7 @@
    "r": [
     "us-west-2"
    ],
-   "i": 0.4,
+   "i": 0.2,
    "o": 1.2
   },
   {
@@ -29259,8 +27468,8 @@
    "r": [
     "ca-west-1"
    ],
-   "i": 5.5,
-   "o": 33
+   "i": 11,
+   "o": 49.5
   },
   {
    "p": "その他",
@@ -29314,7 +27523,7 @@
     "ap-east-2"
    ],
    "i": 10,
-   "o": 45
+   "o": 30
   },
   {
    "p": "その他",
@@ -29358,7 +27567,7 @@
    "r": [
     "ap-south-2"
    ],
-   "i": 5,
+   "i": 10,
    "o": 30
   },
   {
@@ -29368,7 +27577,7 @@
     "ap-southeast-1"
    ],
    "i": 10,
-   "o": 45
+   "o": 30
   },
   {
    "p": "その他",
@@ -29376,8 +27585,8 @@
    "r": [
     "ap-southeast-2"
    ],
-   "i": 10,
-   "o": 45
+   "i": 5,
+   "o": 30
   },
   {
    "p": "その他",
@@ -29403,7 +27612,7 @@
    "r": [
     "ap-southeast-5"
    ],
-   "i": 10,
+   "i": 5,
    "o": 30
   },
   {
@@ -29422,7 +27631,7 @@
     "ap-southeast-7"
    ],
    "i": 10,
-   "o": 30
+   "o": 45
   },
   {
    "p": "その他",
@@ -29448,8 +27657,8 @@
    "r": [
     "eu-central-1"
    ],
-   "i": 5,
-   "o": 30
+   "i": 10,
+   "o": 45
   },
   {
    "p": "その他",
@@ -29494,7 +27703,7 @@
     "eu-west-1"
    ],
    "i": 5,
-   "o": 30
+   "o": 45
   },
   {
    "p": "その他",
@@ -29502,7 +27711,7 @@
    "r": [
     "eu-west-2"
    ],
-   "i": 10,
+   "i": 5,
    "o": 30
   },
   {
@@ -29521,7 +27730,7 @@
     "il-central-1"
    ],
    "i": 10,
-   "o": 30
+   "o": 45
   },
   {
    "p": "その他",
@@ -29548,7 +27757,7 @@
     "sa-east-1"
    ],
    "i": 5,
-   "o": 30
+   "o": 45
   },
   {
    "p": "その他",
@@ -29565,8 +27774,8 @@
    "r": [
     "us-east-2"
    ],
-   "i": 5,
-   "o": 30
+   "i": 10,
+   "o": 45
   },
   {
    "p": "その他",
@@ -29593,7 +27802,7 @@
     "ap-south-1"
    ],
    "i": 2.2,
-   "o": 13.2
+   "o": 19.8
   },
   {
    "p": "その他",
@@ -29602,64 +27811,64 @@
     "ap-south-2"
    ],
    "i": 2.2,
-   "o": 19.8
+   "o": 13.2
   },
   {
    "p": "その他",
    "m": "OpenAI GPT-5.6 Terra",
    "r": [
     "ca-central-1"
-   ],
-   "i": 2.2,
-   "o": 13.2
-  },
-  {
-   "p": "その他",
-   "m": "OpenAI GPT-5.6 Terra",
-   "r": [
-    "ca-west-1"
-   ],
-   "i": 2.2,
-   "o": 13.2
-  },
-  {
-   "p": "その他",
-   "m": "OpenAI GPT-5.6 Terra",
-   "r": [
-    "us-east-1"
-   ],
-   "i": 2.2,
-   "o": 13.2
-  },
-  {
-   "p": "その他",
-   "m": "OpenAI GPT-5.6 Terra",
-   "r": [
-    "us-east-2"
-   ],
-   "i": 2.2,
-   "o": 19.8
-  },
-  {
-   "p": "その他",
-   "m": "OpenAI GPT-5.6 Terra",
-   "r": [
-    "us-west-1"
-   ],
-   "i": 2.2,
-   "o": 19.8
-  },
-  {
-   "p": "その他",
-   "m": "OpenAI GPT-5.6 Terra",
-   "r": [
-    "us-west-2"
    ],
    "i": 4.4,
    "o": 13.2
   },
   {
    "p": "その他",
+   "m": "OpenAI GPT-5.6 Terra",
+   "r": [
+    "ca-west-1"
+   ],
+   "i": 4.4,
+   "o": 13.2
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI GPT-5.6 Terra",
+   "r": [
+    "us-east-1"
+   ],
+   "i": 2.2,
+   "o": 19.8
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI GPT-5.6 Terra",
+   "r": [
+    "us-east-2"
+   ],
+   "i": 4.4,
+   "o": 19.8
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI GPT-5.6 Terra",
+   "r": [
+    "us-west-1"
+   ],
+   "i": 4.4,
+   "o": 19.8
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI GPT-5.6 Terra",
+   "r": [
+    "us-west-2"
+   ],
+   "i": 2.2,
+   "o": 13.2
+  },
+  {
+   "p": "その他",
    "m": "OpenAI GPT-5.6 Terra (クロスリージョン)",
    "r": [
     "af-south-1"
@@ -29673,8 +27882,8 @@
    "r": [
     "ap-east-2"
    ],
-   "i": 2,
-   "o": 18
+   "i": 4,
+   "o": 12
   },
   {
    "p": "その他",
@@ -29692,7 +27901,7 @@
     "ap-northeast-2"
    ],
    "i": 4,
-   "o": 18
+   "o": 12
   },
   {
    "p": "その他",
@@ -29727,7 +27936,7 @@
    "r": [
     "ap-southeast-1"
    ],
-   "i": 2,
+   "i": 4,
    "o": 12
   },
   {
@@ -29736,7 +27945,7 @@
    "r": [
     "ap-southeast-2"
    ],
-   "i": 2,
+   "i": 4,
    "o": 18
   },
   {
@@ -29746,7 +27955,7 @@
     "ap-southeast-3"
    ],
    "i": 2,
-   "o": 18
+   "o": 12
   },
   {
    "p": "その他",
@@ -29799,7 +28008,7 @@
    "r": [
     "ca-west-1"
    ],
-   "i": 2,
+   "i": 4,
    "o": 18
   },
   {
@@ -29809,7 +28018,7 @@
     "eu-central-1"
    ],
    "i": 2,
-   "o": 18
+   "o": 12
   },
   {
    "p": "その他",
@@ -29899,7 +28108,7 @@
     "me-south-1"
    ],
    "i": 4,
-   "o": 18
+   "o": 12
   },
   {
    "p": "その他",
@@ -29916,8 +28125,8 @@
    "r": [
     "us-east-1"
    ],
-   "i": 4,
-   "o": 18
+   "i": 2,
+   "o": 12
   },
   {
    "p": "その他",
@@ -29926,7 +28135,7 @@
     "us-east-2"
    ],
    "i": 2,
-   "o": 18
+   "o": 12
   },
   {
    "p": "その他",
@@ -29943,7 +28152,7 @@
    "r": [
     "us-west-2"
    ],
-   "i": 2,
+   "i": 4,
    "o": 12
   },
   {
@@ -29961,8 +28170,8 @@
    "r": [
     "ca-west-1"
    ],
-   "i": 22,
-   "o": 495
+   "i": 132,
+   "o": 55
   },
   {
    "p": "その他",
@@ -29979,7 +28188,7 @@
    "r": [
     "us-east-2"
    ],
-   "i": 11,
+   "i": 22,
    "o": 55
   },
   {
@@ -30007,7 +28216,7 @@
     "ap-northeast-1"
    ],
    "i": 60,
-   "o": 50
+   "o": 300
   },
   {
    "p": "その他",
@@ -30033,7 +28242,7 @@
    "r": [
     "ap-south-1"
    ],
-   "i": 60,
+   "i": 10,
    "o": 50
   },
   {
@@ -30051,7 +28260,7 @@
    "r": [
     "ap-southeast-2"
    ],
-   "i": 10,
+   "i": 20,
    "o": 450
   },
   {
@@ -30060,7 +28269,7 @@
    "r": [
     "ca-central-1"
    ],
-   "i": 60,
+   "i": 10,
    "o": 450
   },
   {
@@ -30070,7 +28279,7 @@
     "ca-west-1"
    ],
    "i": 60,
-   "o": 300
+   "o": 50
   },
   {
    "p": "その他",
@@ -30096,7 +28305,7 @@
    "r": [
     "eu-west-1"
    ],
-   "i": 120,
+   "i": 60,
    "o": 50
   },
   {
@@ -30133,7 +28342,7 @@
     "us-east-1"
    ],
    "i": 10,
-   "o": 300
+   "o": 450
   },
   {
    "p": "その他",
@@ -30151,7 +28360,7 @@
     "us-west-1"
    ],
    "i": 20,
-   "o": 300
+   "o": 50
   },
   {
    "p": "その他",
@@ -30159,7 +28368,7 @@
    "r": [
     "us-west-2"
    ],
-   "i": 10,
+   "i": 120,
    "o": 300
   },
   {
@@ -30178,7 +28387,7 @@
     "ca-west-1"
    ],
    "i": 0.22,
-   "o": 0.825
+   "o": 0.55
   },
   {
    "p": "その他",
@@ -30195,7 +28404,7 @@
    "r": [
     "us-east-2"
    ],
-   "i": 0.11,
+   "i": 0.22,
    "o": 0.825
   },
   {
@@ -30204,7 +28413,7 @@
    "r": [
     "us-west-1"
    ],
-   "i": 0.22,
+   "i": 0.11,
    "o": 0.825
   },
   {
@@ -30222,7 +28431,7 @@
    "r": [
     "af-south-1"
    ],
-   "i": 0.2,
+   "i": 0.1,
    "o": 0.5
   },
   {
@@ -30231,7 +28440,7 @@
    "r": [
     "ap-east-2"
    ],
-   "i": 0.2,
+   "i": 0.1,
    "o": 0.75
   },
   {
@@ -30249,7 +28458,7 @@
    "r": [
     "ap-northeast-2"
    ],
-   "i": 0.2,
+   "i": 0.1,
    "o": 0.5
   },
   {
@@ -30268,7 +28477,7 @@
     "ap-south-1"
    ],
    "i": 0.1,
-   "o": 0.75
+   "o": 0.5
   },
   {
    "p": "その他",
@@ -30286,7 +28495,7 @@
     "ap-southeast-1"
    ],
    "i": 0.2,
-   "o": 0.5
+   "o": 0.75
   },
   {
    "p": "その他",
@@ -30294,7 +28503,7 @@
    "r": [
     "ap-southeast-2"
    ],
-   "i": 0.1,
+   "i": 0.2,
    "o": 0.75
   },
   {
@@ -30303,7 +28512,7 @@
    "r": [
     "ap-southeast-3"
    ],
-   "i": 0.1,
+   "i": 0.2,
    "o": 0.5
   },
   {
@@ -30348,8 +28557,8 @@
    "r": [
     "ca-central-1"
    ],
-   "i": 0.2,
-   "o": 0.75
+   "i": 0.1,
+   "o": 0.5
   },
   {
    "p": "その他",
@@ -30357,7 +28566,7 @@
    "r": [
     "ca-west-1"
    ],
-   "i": 0.2,
+   "i": 0.1,
    "o": 0.75
   },
   {
@@ -30366,7 +28575,7 @@
    "r": [
     "eu-central-1"
    ],
-   "i": 0.2,
+   "i": 0.1,
    "o": 0.75
   },
   {
@@ -30375,7 +28584,7 @@
    "r": [
     "eu-central-2"
    ],
-   "i": 0.1,
+   "i": 0.2,
    "o": 0.75
   },
   {
@@ -30393,7 +28602,7 @@
    "r": [
     "eu-south-1"
    ],
-   "i": 0.1,
+   "i": 0.2,
    "o": 0.5
   },
   {
@@ -30402,7 +28611,7 @@
    "r": [
     "eu-south-2"
    ],
-   "i": 0.1,
+   "i": 0.2,
    "o": 0.5
   },
   {
@@ -30421,7 +28630,7 @@
     "eu-west-2"
    ],
    "i": 0.2,
-   "o": 0.5
+   "o": 0.75
   },
   {
    "p": "その他",
@@ -30429,7 +28638,7 @@
    "r": [
     "eu-west-3"
    ],
-   "i": 0.2,
+   "i": 0.1,
    "o": 0.75
   },
   {
@@ -30438,7 +28647,7 @@
    "r": [
     "il-central-1"
    ],
-   "i": 0.2,
+   "i": 0.1,
    "o": 0.75
   },
   {
@@ -30474,8 +28683,8 @@
    "r": [
     "us-east-2"
    ],
-   "i": 0.2,
-   "o": 0.75
+   "i": 0.1,
+   "o": 0.5
   },
   {
    "p": "その他",
@@ -30519,8 +28728,8 @@
    "r": [
     "us-east-1"
    ],
-   "i": 4.4,
-   "o": 11
+   "i": 2.2,
+   "o": 16.5
   },
   {
    "p": "その他",
@@ -30600,8 +28809,8 @@
    "r": [
     "ap-south-1"
    ],
-   "i": 4,
-   "o": 10
+   "i": 2,
+   "o": 15
   },
   {
    "p": "その他",
@@ -30610,7 +28819,7 @@
     "ap-south-2"
    ],
    "i": 2,
-   "o": 10
+   "o": 15
   },
   {
    "p": "その他",
@@ -30619,7 +28828,7 @@
     "ap-southeast-1"
    ],
    "i": 2,
-   "o": 15
+   "o": 10
   },
   {
    "p": "その他",
@@ -30628,7 +28837,7 @@
     "ap-southeast-2"
    ],
    "i": 2,
-   "o": 10
+   "o": 15
   },
   {
    "p": "その他",
@@ -30645,7 +28854,7 @@
    "r": [
     "ap-southeast-4"
    ],
-   "i": 4,
+   "i": 2,
    "o": 10
   },
   {
@@ -30672,8 +28881,8 @@
    "r": [
     "ap-southeast-7"
    ],
-   "i": 4,
-   "o": 10
+   "i": 2,
+   "o": 15
   },
   {
    "p": "その他",
@@ -30681,7 +28890,7 @@
    "r": [
     "ca-central-1"
    ],
-   "i": 4,
+   "i": 2,
    "o": 10
   },
   {
@@ -30699,7 +28908,7 @@
    "r": [
     "eu-central-1"
    ],
-   "i": 2,
+   "i": 4,
    "o": 15
   },
   {
@@ -30718,7 +28927,7 @@
     "eu-north-1"
    ],
    "i": 4,
-   "o": 10
+   "o": 15
   },
   {
    "p": "その他",
@@ -30753,7 +28962,7 @@
    "r": [
     "eu-west-2"
    ],
-   "i": 2,
+   "i": 4,
    "o": 10
   },
   {
@@ -30762,7 +28971,7 @@
    "r": [
     "eu-west-3"
    ],
-   "i": 4,
+   "i": 2,
    "o": 15
   },
   {
@@ -30781,7 +28990,7 @@
     "mx-central-1"
    ],
    "i": 2,
-   "o": 15
+   "o": 10
   },
   {
    "p": "その他",
@@ -30798,8 +29007,8 @@
    "r": [
     "us-east-1"
    ],
-   "i": 4,
-   "o": 10
+   "i": 2,
+   "o": 15
   },
   {
    "p": "その他",
@@ -30825,7 +29034,7 @@
    "r": [
     "us-west-2"
    ],
-   "i": 4,
+   "i": 2,
    "o": 15
   },
   {
@@ -30834,7 +29043,7 @@
    "r": [
     "ca-central-1"
    ],
-   "i": 4.4,
+   "i": 26.4,
    "o": 16.5
   },
   {
@@ -30853,7 +29062,7 @@
     "us-east-1"
    ],
    "i": 26.4,
-   "o": 11
+   "o": 66
   },
   {
    "p": "その他",
@@ -30862,7 +29071,7 @@
     "us-east-2"
    ],
    "i": 4.4,
-   "o": 99
+   "o": 11
   },
   {
    "p": "その他",
@@ -30879,8 +29088,8 @@
    "r": [
     "us-west-2"
    ],
-   "i": 4.4,
-   "o": 16.5
+   "i": 13.2,
+   "o": 11
   },
   {
    "p": "その他",
@@ -30898,7 +29107,7 @@
     "ap-east-2"
    ],
    "i": 24,
-   "o": 90
+   "o": 60
   },
   {
    "p": "その他",
@@ -30906,7 +29115,7 @@
    "r": [
     "ap-northeast-1"
    ],
-   "i": 24,
+   "i": 2,
    "o": 60
   },
   {
@@ -30924,7 +29133,7 @@
    "r": [
     "ap-northeast-3"
    ],
-   "i": 24,
+   "i": 4,
    "o": 10
   },
   {
@@ -30933,8 +29142,8 @@
    "r": [
     "ap-south-1"
    ],
-   "i": 12,
-   "o": 10
+   "i": 2,
+   "o": 60
   },
   {
    "p": "その他",
@@ -30942,7 +29151,7 @@
    "r": [
     "ap-south-2"
    ],
-   "i": 24,
+   "i": 4,
    "o": 10
   },
   {
@@ -30952,7 +29161,7 @@
     "ap-southeast-1"
    ],
    "i": 24,
-   "o": 10
+   "o": 90
   },
   {
    "p": "その他",
@@ -30960,8 +29169,8 @@
    "r": [
     "ap-southeast-2"
    ],
-   "i": 12,
-   "o": 10
+   "i": 2,
+   "o": 60
   },
   {
    "p": "その他",
@@ -30969,8 +29178,8 @@
    "r": [
     "ap-southeast-3"
    ],
-   "i": 2,
-   "o": 60
+   "i": 12,
+   "o": 90
   },
   {
    "p": "その他",
@@ -30996,8 +29205,8 @@
    "r": [
     "ap-southeast-6"
    ],
-   "i": 24,
-   "o": 60
+   "i": 12,
+   "o": 90
   },
   {
    "p": "その他",
@@ -31005,8 +29214,8 @@
    "r": [
     "ap-southeast-7"
    ],
-   "i": 12,
-   "o": 10
+   "i": 4,
+   "o": 60
   },
   {
    "p": "その他",
@@ -31014,8 +29223,8 @@
    "r": [
     "ca-central-1"
    ],
-   "i": 12,
-   "o": 90
+   "i": 4,
+   "o": 60
   },
   {
    "p": "その他",
@@ -31024,7 +29233,7 @@
     "ca-west-1"
    ],
    "i": 4,
-   "o": 15
+   "o": 60
   },
   {
    "p": "その他",
@@ -31051,7 +29260,7 @@
     "eu-north-1"
    ],
    "i": 4,
-   "o": 10
+   "o": 60
   },
   {
    "p": "その他",
@@ -31069,7 +29278,7 @@
     "eu-south-2"
    ],
    "i": 12,
-   "o": 90
+   "o": 60
   },
   {
    "p": "その他",
@@ -31078,7 +29287,7 @@
     "eu-west-1"
    ],
    "i": 24,
-   "o": 90
+   "o": 60
   },
   {
    "p": "その他",
@@ -31086,7 +29295,7 @@
    "r": [
     "eu-west-2"
    ],
-   "i": 24,
+   "i": 2,
    "o": 10
   },
   {
@@ -31095,7 +29304,7 @@
    "r": [
     "eu-west-3"
    ],
-   "i": 2,
+   "i": 4,
    "o": 90
   },
   {
@@ -31113,7 +29322,7 @@
    "r": [
     "mx-central-1"
    ],
-   "i": 4,
+   "i": 2,
    "o": 60
   },
   {
@@ -31132,7 +29341,7 @@
     "us-east-1"
    ],
    "i": 2,
-   "o": 90
+   "o": 10
   },
   {
    "p": "その他",
@@ -31158,7 +29367,7 @@
    "r": [
     "us-west-2"
    ],
-   "i": 2,
+   "i": 24,
    "o": 60
   },
   {
@@ -31176,8 +29385,8 @@
    "r": [
     "ca-west-1"
    ],
-   "i": 1.1,
-   "o": 8.25
+   "i": 2.2,
+   "o": 5.5
   },
   {
    "p": "その他",
@@ -31195,7 +29404,7 @@
     "us-east-2"
    ],
    "i": 1.1,
-   "o": 5.5
+   "o": 8.25
   },
   {
    "p": "その他",
@@ -31222,7 +29431,7 @@
     "af-south-1"
    ],
    "i": 2,
-   "o": 7.5
+   "o": 5
   },
   {
    "p": "その他",
@@ -31248,7 +29457,7 @@
    "r": [
     "ap-northeast-2"
    ],
-   "i": 1,
+   "i": 2,
    "o": 5
   },
   {
@@ -31257,7 +29466,7 @@
    "r": [
     "ap-northeast-3"
    ],
-   "i": 1,
+   "i": 2,
    "o": 5
   },
   {
@@ -31266,7 +29475,7 @@
    "r": [
     "ap-south-1"
    ],
-   "i": 2,
+   "i": 1,
    "o": 7.5
   },
   {
@@ -31330,7 +29539,7 @@
     "ap-southeast-6"
    ],
    "i": 2,
-   "o": 7.5
+   "o": 5
   },
   {
    "p": "その他",
@@ -31348,7 +29557,7 @@
     "ca-central-1"
    ],
    "i": 1,
-   "o": 7.5
+   "o": 5
   },
   {
    "p": "その他",
@@ -31356,7 +29565,7 @@
    "r": [
     "ca-west-1"
    ],
-   "i": 2,
+   "i": 1,
    "o": 5
   },
   {
@@ -31365,7 +29574,7 @@
    "r": [
     "eu-central-1"
    ],
-   "i": 2,
+   "i": 1,
    "o": 5
   },
   {
@@ -31383,7 +29592,7 @@
    "r": [
     "eu-north-1"
    ],
-   "i": 1,
+   "i": 2,
    "o": 7.5
   },
   {
@@ -31392,7 +29601,7 @@
    "r": [
     "eu-south-1"
    ],
-   "i": 2,
+   "i": 1,
    "o": 5
   },
   {
@@ -31429,7 +29638,7 @@
     "eu-west-3"
    ],
    "i": 2,
-   "o": 7.5
+   "o": 5
   },
   {
    "p": "その他",
@@ -31446,7 +29655,7 @@
    "r": [
     "me-south-1"
    ],
-   "i": 2,
+   "i": 1,
    "o": 5
   },
   {
@@ -31455,8 +29664,8 @@
    "r": [
     "mx-central-1"
    ],
-   "i": 1,
-   "o": 5
+   "i": 2,
+   "o": 7.5
   },
   {
    "p": "その他",
@@ -31465,7 +29674,7 @@
     "sa-east-1"
    ],
    "i": 2,
-   "o": 5
+   "o": 7.5
   },
   {
    "p": "その他",
@@ -31483,7 +29692,7 @@
     "us-east-2"
    ],
    "i": 2,
-   "o": 5
+   "o": 7.5
   },
   {
    "p": "その他",
@@ -31500,7 +29709,7 @@
    "r": [
     "us-west-2"
    ],
-   "i": 1,
+   "i": 2,
    "o": 5
   },
   {
@@ -31528,7 +29737,7 @@
     "us-east-1"
    ],
    "i": 26.4,
-   "o": 66
+   "o": 132
   },
   {
    "p": "その他",
@@ -31546,7 +29755,7 @@
     "us-west-1"
    ],
    "i": 52.8,
-   "o": 44
+   "o": 132
   },
   {
    "p": "その他",
@@ -31555,7 +29764,7 @@
     "us-west-2"
    ],
    "i": 8.8,
-   "o": 44
+   "o": 132
   },
   {
    "p": "その他",
@@ -31563,8 +29772,8 @@
    "r": [
     "af-south-1"
    ],
-   "i": 16,
-   "o": 60
+   "i": 48,
+   "o": 40
   },
   {
    "p": "その他",
@@ -31572,8 +29781,8 @@
    "r": [
     "ap-east-2"
    ],
-   "i": 8,
-   "o": 120
+   "i": 48,
+   "o": 40
   },
   {
    "p": "その他",
@@ -31608,8 +29817,8 @@
    "r": [
     "ap-south-1"
    ],
-   "i": 16,
-   "o": 120
+   "i": 24,
+   "o": 40
   },
   {
    "p": "その他",
@@ -31617,8 +29826,8 @@
    "r": [
     "ap-south-2"
    ],
-   "i": 16,
-   "o": 60
+   "i": 48,
+   "o": 180
   },
   {
    "p": "その他",
@@ -31627,7 +29836,7 @@
     "ap-southeast-1"
    ],
    "i": 8,
-   "o": 120
+   "o": 180
   },
   {
    "p": "その他",
@@ -31644,7 +29853,7 @@
    "r": [
     "ap-southeast-3"
    ],
-   "i": 48,
+   "i": 24,
    "o": 180
   },
   {
@@ -31653,8 +29862,8 @@
    "r": [
     "ap-southeast-4"
    ],
-   "i": 8,
-   "o": 60
+   "i": 48,
+   "o": 40
   },
   {
    "p": "その他",
@@ -31663,7 +29872,7 @@
     "ap-southeast-5"
    ],
    "i": 16,
-   "o": 180
+   "o": 120
   },
   {
    "p": "その他",
@@ -31671,8 +29880,8 @@
    "r": [
     "ap-southeast-6"
    ],
-   "i": 8,
-   "o": 40
+   "i": 16,
+   "o": 180
   },
   {
    "p": "その他",
@@ -31681,7 +29890,7 @@
     "ap-southeast-7"
    ],
    "i": 8,
-   "o": 60
+   "o": 120
   },
   {
    "p": "その他",
@@ -31689,7 +29898,7 @@
    "r": [
     "ca-central-1"
    ],
-   "i": 24,
+   "i": 48,
    "o": 40
   },
   {
@@ -31708,7 +29917,7 @@
     "eu-central-1"
    ],
    "i": 16,
-   "o": 180
+   "o": 60
   },
   {
    "p": "その他",
@@ -31716,7 +29925,7 @@
    "r": [
     "eu-central-2"
    ],
-   "i": 16,
+   "i": 48,
    "o": 40
   },
   {
@@ -31734,8 +29943,8 @@
    "r": [
     "eu-south-1"
    ],
-   "i": 8,
-   "o": 180
+   "i": 16,
+   "o": 120
   },
   {
    "p": "その他",
@@ -31762,7 +29971,7 @@
     "eu-west-2"
    ],
    "i": 8,
-   "o": 40
+   "o": 120
   },
   {
    "p": "その他",
@@ -31771,7 +29980,7 @@
     "eu-west-3"
    ],
    "i": 48,
-   "o": 120
+   "o": 40
   },
   {
    "p": "その他",
@@ -31780,7 +29989,7 @@
     "il-central-1"
    ],
    "i": 24,
-   "o": 40
+   "o": 60
   },
   {
    "p": "その他",
@@ -31789,7 +29998,7 @@
     "mx-central-1"
    ],
    "i": 24,
-   "o": 40
+   "o": 120
   },
   {
    "p": "その他",
@@ -31797,8 +30006,8 @@
    "r": [
     "sa-east-1"
    ],
-   "i": 8,
-   "o": 120
+   "i": 48,
+   "o": 60
   },
   {
    "p": "その他",
@@ -31807,7 +30016,7 @@
     "us-east-1"
    ],
    "i": 8,
-   "o": 60
+   "o": 40
   },
   {
    "p": "その他",
@@ -31824,8 +30033,8 @@
    "r": [
     "us-west-1"
    ],
-   "i": 16,
-   "o": 120
+   "i": 24,
+   "o": 60
   },
   {
    "p": "その他",
@@ -31851,7 +30060,7 @@
    "r": [
     "ca-west-1"
    ],
-   "i": 4.4,
+   "i": 2.2,
    "o": 16.5
   },
   {
@@ -31861,7 +30070,7 @@
     "us-east-1"
    ],
    "i": 4.4,
-   "o": 11
+   "o": 16.5
   },
   {
    "p": "その他",
@@ -31869,7 +30078,7 @@
    "r": [
     "us-east-2"
    ],
-   "i": 2.2,
+   "i": 4.4,
    "o": 11
   },
   {
@@ -31878,7 +30087,7 @@
    "r": [
     "us-west-1"
    ],
-   "i": 2.2,
+   "i": 4.4,
    "o": 16.5
   },
   {
@@ -31887,8 +30096,8 @@
    "r": [
     "us-west-2"
    ],
-   "i": 4.4,
-   "o": 11
+   "i": 2.2,
+   "o": 16.5
   },
   {
    "p": "その他",
@@ -31896,7 +30105,7 @@
    "r": [
     "af-south-1"
    ],
-   "i": 2,
+   "i": 4,
    "o": 15
   },
   {
@@ -31915,7 +30124,7 @@
     "ap-northeast-1"
    ],
    "i": 2,
-   "o": 10
+   "o": 15
   },
   {
    "p": "その他",
@@ -31933,7 +30142,7 @@
     "ap-northeast-3"
    ],
    "i": 4,
-   "o": 15
+   "o": 10
   },
   {
    "p": "その他",
@@ -31941,7 +30150,7 @@
    "r": [
     "ap-south-1"
    ],
-   "i": 4,
+   "i": 2,
    "o": 10
   },
   {
@@ -31959,7 +30168,7 @@
    "r": [
     "ap-southeast-1"
    ],
-   "i": 4,
+   "i": 2,
    "o": 15
   },
   {
@@ -31968,7 +30177,7 @@
    "r": [
     "ap-southeast-2"
    ],
-   "i": 4,
+   "i": 2,
    "o": 10
   },
   {
@@ -31995,8 +30204,8 @@
    "r": [
     "ap-southeast-5"
    ],
-   "i": 2,
-   "o": 15
+   "i": 4,
+   "o": 10
   },
   {
    "p": "その他",
@@ -32013,7 +30222,7 @@
    "r": [
     "ap-southeast-7"
    ],
-   "i": 4,
+   "i": 2,
    "o": 10
   },
   {
@@ -32023,7 +30232,7 @@
     "ca-central-1"
    ],
    "i": 4,
-   "o": 10
+   "o": 15
   },
   {
    "p": "その他",
@@ -32032,7 +30241,7 @@
     "ca-west-1"
    ],
    "i": 2,
-   "o": 15
+   "o": 10
   },
   {
    "p": "その他",
@@ -32040,8 +30249,8 @@
    "r": [
     "eu-central-1"
    ],
-   "i": 2,
-   "o": 10
+   "i": 4,
+   "o": 15
   },
   {
    "p": "その他",
@@ -32086,7 +30295,7 @@
     "eu-west-1"
    ],
    "i": 4,
-   "o": 10
+   "o": 15
   },
   {
    "p": "その他",
@@ -32113,7 +30322,7 @@
     "il-central-1"
    ],
    "i": 2,
-   "o": 10
+   "o": 15
   },
   {
    "p": "その他",
@@ -32121,7 +30330,7 @@
    "r": [
     "mx-central-1"
    ],
-   "i": 2,
+   "i": 4,
    "o": 10
   },
   {
@@ -32130,7 +30339,7 @@
    "r": [
     "sa-east-1"
    ],
-   "i": 2,
+   "i": 4,
    "o": 15
   },
   {
@@ -32149,7 +30358,7 @@
     "us-east-2"
    ],
    "i": 2,
-   "o": 15
+   "o": 10
   },
   {
    "p": "その他",
@@ -32176,7 +30385,7 @@
     "ca-central-1"
    ],
    "i": 8.8,
-   "o": 66
+   "o": 44
   },
   {
    "p": "その他",
@@ -32194,7 +30403,7 @@
     "us-east-1"
    ],
    "i": 8.8,
-   "o": 44
+   "o": 66
   },
   {
    "p": "その他",
@@ -32202,8 +30411,8 @@
    "r": [
     "us-east-2"
    ],
-   "i": 17.6,
-   "o": 44
+   "i": 8.8,
+   "o": 66
   },
   {
    "p": "その他",
@@ -32220,8 +30429,8 @@
    "r": [
     "us-west-2"
    ],
-   "i": 17.6,
-   "o": 66
+   "i": 8.8,
+   "o": 44
   },
   {
    "p": "その他",
@@ -32230,7 +30439,7 @@
     "af-south-1"
    ],
    "i": 16,
-   "o": 40
+   "o": 60
   },
   {
    "p": "その他",
@@ -32265,7 +30474,7 @@
    "r": [
     "ap-northeast-3"
    ],
-   "i": 8,
+   "i": 16,
    "o": 40
   },
   {
@@ -32274,7 +30483,7 @@
    "r": [
     "ap-south-1"
    ],
-   "i": 8,
+   "i": 16,
    "o": 40
   },
   {
@@ -32284,7 +30493,7 @@
     "ap-south-2"
    ],
    "i": 16,
-   "o": 60
+   "o": 40
   },
   {
    "p": "その他",
@@ -32292,7 +30501,7 @@
    "r": [
     "ap-southeast-1"
    ],
-   "i": 16,
+   "i": 8,
    "o": 40
   },
   {
@@ -32320,7 +30529,7 @@
     "ap-southeast-4"
    ],
    "i": 8,
-   "o": 60
+   "o": 40
   },
   {
    "p": "その他",
@@ -32346,7 +30555,7 @@
    "r": [
     "ap-southeast-7"
    ],
-   "i": 16,
+   "i": 8,
    "o": 60
   },
   {
@@ -32364,8 +30573,8 @@
    "r": [
     "ca-west-1"
    ],
-   "i": 8,
-   "o": 60
+   "i": 16,
+   "o": 40
   },
   {
    "p": "その他",
@@ -32374,7 +30583,7 @@
     "eu-central-1"
    ],
    "i": 16,
-   "o": 40
+   "o": 60
   },
   {
    "p": "その他",
@@ -32382,7 +30591,7 @@
    "r": [
     "eu-central-2"
    ],
-   "i": 8,
+   "i": 16,
    "o": 60
   },
   {
@@ -32410,7 +30619,7 @@
     "eu-south-2"
    ],
    "i": 16,
-   "o": 60
+   "o": 40
   },
   {
    "p": "その他",
@@ -32427,7 +30636,7 @@
    "r": [
     "eu-west-2"
    ],
-   "i": 8,
+   "i": 16,
    "o": 40
   },
   {
@@ -32436,7 +30645,7 @@
    "r": [
     "eu-west-3"
    ],
-   "i": 16,
+   "i": 8,
    "o": 60
   },
   {
@@ -32445,8 +30654,8 @@
    "r": [
     "il-central-1"
    ],
-   "i": 8,
-   "o": 60
+   "i": 16,
+   "o": 40
   },
   {
    "p": "その他",
@@ -32455,7 +30664,7 @@
     "mx-central-1"
    ],
    "i": 16,
-   "o": 40
+   "o": 60
   },
   {
    "p": "その他",
@@ -32473,7 +30682,7 @@
     "us-east-1"
    ],
    "i": 8,
-   "o": 40
+   "o": 60
   },
   {
    "p": "その他",
@@ -32482,7 +30691,7 @@
     "us-east-2"
    ],
    "i": 16,
-   "o": 40
+   "o": 60
   },
   {
    "p": "その他",
@@ -32499,7 +30708,7 @@
    "r": [
     "us-west-2"
    ],
-   "i": 8,
+   "i": 16,
    "o": 40
   },
   {
