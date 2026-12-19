@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T00:06:37.237Z",
+ "generatedAt": "2026-12-19T23:41:21.195Z",
  "source": "AWS Price List Bulk API (AmazonBedrock + AmazonBedrockFoundationModels)",
  "publicationDate": "2026-12-11T20:40:13Z",
  "rows": [
@@ -8801,6 +8801,15 @@
    "m": "Claude Opus 5.5",
    "r": [
     "ap-northeast-1"
+   ],
+   "i": 4.4,
+   "o": 22
+  },
+  {
+   "p": "Anthropic",
+   "m": "Claude Opus 5.5",
+   "r": [
+    "ap-northeast-2"
    ],
    "i": 4.4,
    "o": 22
