@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-22T02:31:05.117Z",
+ "generatedAt": "2026-12-24T01:03:24.489Z",
  "source": "AWS Price List Bulk API (AmazonBedrock + AmazonBedrockFoundationModels)",
- "publicationDate": "2026-12-22T01:47:03Z",
+ "publicationDate": "2026-12-23T18:29:58Z",
  "rows": [
   {
    "p": "AI21 Labs",
@@ -27875,6 +27875,339 @@
    ],
    "i": 40,
    "o": 150
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI Daybreak Red: GPT-6.2 Cyber",
+   "r": [
+    "ca-central-1"
+   ],
+   "i": 44,
+   "o": 220
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI Daybreak Red: GPT-6.2 Cyber",
+   "r": [
+    "ca-west-1"
+   ],
+   "i": 44,
+   "o": 330
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI Daybreak Red: GPT-6.2 Cyber",
+   "r": [
+    "us-east-1"
+   ],
+   "i": 44,
+   "o": 220
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI Daybreak Red: GPT-6.2 Cyber",
+   "r": [
+    "us-east-2"
+   ],
+   "i": 44,
+   "o": 330
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI Daybreak Red: GPT-6.2 Cyber",
+   "r": [
+    "us-west-1"
+   ],
+   "i": 88,
+   "o": 220
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI Daybreak Red: GPT-6.2 Cyber",
+   "r": [
+    "us-west-2"
+   ],
+   "i": 44,
+   "o": 220
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI Daybreak Red: GPT-6.2 Cyber (クロスリージョン)",
+   "r": [
+    "af-south-1"
+   ],
+   "i": 40,
+   "o": 200
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI Daybreak Red: GPT-6.2 Cyber (クロスリージョン)",
+   "r": [
+    "ap-east-2"
+   ],
+   "i": 80,
+   "o": 300
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI Daybreak Red: GPT-6.2 Cyber (クロスリージョン)",
+   "r": [
+    "ap-northeast-1"
+   ],
+   "i": 40,
+   "o": 200
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI Daybreak Red: GPT-6.2 Cyber (クロスリージョン)",
+   "r": [
+    "ap-northeast-2"
+   ],
+   "i": 40,
+   "o": 300
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI Daybreak Red: GPT-6.2 Cyber (クロスリージョン)",
+   "r": [
+    "ap-northeast-3"
+   ],
+   "i": 40,
+   "o": 200
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI Daybreak Red: GPT-6.2 Cyber (クロスリージョン)",
+   "r": [
+    "ap-south-1"
+   ],
+   "i": 80,
+   "o": 300
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI Daybreak Red: GPT-6.2 Cyber (クロスリージョン)",
+   "r": [
+    "ap-south-2"
+   ],
+   "i": 80,
+   "o": 200
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI Daybreak Red: GPT-6.2 Cyber (クロスリージョン)",
+   "r": [
+    "ap-southeast-1"
+   ],
+   "i": 40,
+   "o": 200
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI Daybreak Red: GPT-6.2 Cyber (クロスリージョン)",
+   "r": [
+    "ap-southeast-2"
+   ],
+   "i": 40,
+   "o": 200
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI Daybreak Red: GPT-6.2 Cyber (クロスリージョン)",
+   "r": [
+    "ap-southeast-3"
+   ],
+   "i": 80,
+   "o": 300
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI Daybreak Red: GPT-6.2 Cyber (クロスリージョン)",
+   "r": [
+    "ap-southeast-4"
+   ],
+   "i": 40,
+   "o": 200
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI Daybreak Red: GPT-6.2 Cyber (クロスリージョン)",
+   "r": [
+    "ap-southeast-5"
+   ],
+   "i": 80,
+   "o": 300
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI Daybreak Red: GPT-6.2 Cyber (クロスリージョン)",
+   "r": [
+    "ap-southeast-6"
+   ],
+   "i": 40,
+   "o": 300
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI Daybreak Red: GPT-6.2 Cyber (クロスリージョン)",
+   "r": [
+    "ap-southeast-7"
+   ],
+   "i": 80,
+   "o": 300
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI Daybreak Red: GPT-6.2 Cyber (クロスリージョン)",
+   "r": [
+    "ca-central-1"
+   ],
+   "i": 80,
+   "o": 300
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI Daybreak Red: GPT-6.2 Cyber (クロスリージョン)",
+   "r": [
+    "ca-west-1"
+   ],
+   "i": 40,
+   "o": 300
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI Daybreak Red: GPT-6.2 Cyber (クロスリージョン)",
+   "r": [
+    "eu-central-1"
+   ],
+   "i": 40,
+   "o": 300
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI Daybreak Red: GPT-6.2 Cyber (クロスリージョン)",
+   "r": [
+    "eu-central-2"
+   ],
+   "i": 80,
+   "o": 300
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI Daybreak Red: GPT-6.2 Cyber (クロスリージョン)",
+   "r": [
+    "eu-north-1"
+   ],
+   "i": 80,
+   "o": 200
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI Daybreak Red: GPT-6.2 Cyber (クロスリージョン)",
+   "r": [
+    "eu-south-1"
+   ],
+   "i": 80,
+   "o": 300
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI Daybreak Red: GPT-6.2 Cyber (クロスリージョン)",
+   "r": [
+    "eu-south-2"
+   ],
+   "i": 40,
+   "o": 200
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI Daybreak Red: GPT-6.2 Cyber (クロスリージョン)",
+   "r": [
+    "eu-west-1"
+   ],
+   "i": 40,
+   "o": 300
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI Daybreak Red: GPT-6.2 Cyber (クロスリージョン)",
+   "r": [
+    "eu-west-2"
+   ],
+   "i": 80,
+   "o": 300
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI Daybreak Red: GPT-6.2 Cyber (クロスリージョン)",
+   "r": [
+    "eu-west-3"
+   ],
+   "i": 80,
+   "o": 300
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI Daybreak Red: GPT-6.2 Cyber (クロスリージョン)",
+   "r": [
+    "il-central-1"
+   ],
+   "i": 40,
+   "o": 300
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI Daybreak Red: GPT-6.2 Cyber (クロスリージョン)",
+   "r": [
+    "mx-central-1"
+   ],
+   "i": 80,
+   "o": 300
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI Daybreak Red: GPT-6.2 Cyber (クロスリージョン)",
+   "r": [
+    "sa-east-1"
+   ],
+   "i": 80,
+   "o": 300
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI Daybreak Red: GPT-6.2 Cyber (クロスリージョン)",
+   "r": [
+    "us-east-1"
+   ],
+   "i": 40,
+   "o": 200
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI Daybreak Red: GPT-6.2 Cyber (クロスリージョン)",
+   "r": [
+    "us-east-2"
+   ],
+   "i": 40,
+   "o": 200
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI Daybreak Red: GPT-6.2 Cyber (クロスリージョン)",
+   "r": [
+    "us-west-1"
+   ],
+   "i": 40,
+   "o": 200
+  },
+  {
+   "p": "その他",
+   "m": "OpenAI Daybreak Red: GPT-6.2 Cyber (クロスリージョン)",
+   "r": [
+    "us-west-2"
+   ],
+   "i": 40,
+   "o": 200
   },
   {
    "p": "その他",
